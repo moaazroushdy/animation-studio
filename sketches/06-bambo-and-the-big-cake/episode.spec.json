@@ -1,0 +1,781 @@
+{
+  "film": "ep06_bambo-and-the-big-cake",
+  "title_ar": "بامبو والكعكة الكبيرة",
+  "age_band": "3-6",
+  "age_note": "يصلح لحد ١٠",
+  "fps": 30,
+  "canvas": [
+    1920,
+    1080
+  ],
+  "look": {
+    "style": "Pixar-like target (إخراج مستهدف، مش 3D حقيقي: شوف README)",
+    "lighting": "ضوء مطبخ أصفر دافي؛ إضاءة مفتاح دافية، فيل ناعم",
+    "depth_of_field": "shallow",
+    "shape_language": "أشكال مدوّرة جذابة، عيون كبيرة معبّرة، سيلويت واضح",
+    "palette": {
+      "background": "#FFF1E0",
+      "character_main": "#2D2A32",
+      "accents": [
+        "#FF7F95",
+        "#FFD166",
+        "#9BD18B",
+        "#8ECAE6"
+      ]
+    }
+  },
+  "characters": [
+    {
+      "id": "bambo",
+      "name": "بامبو",
+      "desc": "باندا صغير مدوّر، فرو أبيض وأسود وبطن طرية",
+      "voice": {
+        "pitch_st": 8,
+        "rate_wpm": 125,
+        "timbre": "طفل/طفلة صغيرة مرحة"
+      }
+    },
+    {
+      "id": "nana",
+      "name": "نانا",
+      "desc": "جدة باندا هادية بوشاح وردي",
+      "voice": {
+        "pitch_st": -5,
+        "rate_wpm": 80,
+        "timbre": "أم دافية"
+      }
+    }
+  ],
+  "voice_cast": [
+    {
+      "id": "bambo",
+      "role": "character",
+      "pitch_st": 8,
+      "rate_wpm": 125,
+      "timbre": "طفل/طفلة صغيرة مرحة"
+    },
+    {
+      "id": "nana",
+      "role": "character",
+      "pitch_st": -5,
+      "rate_wpm": 80,
+      "timbre": "أم دافية"
+    }
+  ],
+  "story": {
+    "one_line": "بامبو: عايز ياكل الكعكة الحلوة، بس مبالغ في الأكل أو العناد. الحل: أكل شريحة وقسم الباقي فرقص مع الكل.",
+    "spine": {
+      "once": "بامبو باندا صغير بيحب الحلويات",
+      "every_day": "بياكل حلوى كل يوم",
+      "one_day": "جت كعكة كبيرة",
+      "b1": "أكلها كلها فبطنه تقلت",
+      "b2": "رفض ياكل خالص فاتفرج على أصحابه",
+      "until": "أكل شريحة وقسم الباقي فرقص مع الكل"
+    },
+    "want": "ياكل الكعكة الحلوة",
+    "flaw": "مبالغ في الأكل أو العناد",
+    "stakes": "لو أكل الكعكة كلها هيتعب، ولو رفض هيفضل بعيد عن الفرحة",
+    "virtue": {
+      "name": "الاعتدال",
+      "mean": "شريحة مناسبة ويشارك الباقي",
+      "excess": "إسراف: ياكل الكعكة كلها",
+      "deficiency": "حرمان وعناد: يرفض ياكل حتى شريحة ويقعد جعان"
+    },
+    "moral_shown": {
+      "shot": "s3",
+      "how": "لما ياكل كله بطنه تقل وما يقدرش يرقص، ولما يرفض يقعد بره الطاولة. الشريحة الصح بتخلّيه يرقص ويشارك."
+    },
+    "emotional_turn_shot": "s3",
+    "calm_landing_shot": "s8",
+    "hook_shot": "s1"
+  },
+  "verses": [],
+  "credits": [],
+  "shots": [
+    {
+      "id": "s1",
+      "frames": [
+        0,
+        60
+      ],
+      "why": "خطاف",
+      "on_screen": "مطبخ دافي. نانا بتحط كعكة كبيرة على الترابيزة. بامبو بينط.",
+      "motion": [
+        {
+          "target": "bambo",
+          "type": "body",
+          "what": "بامبو ينط ويتدحرج من الفرحة",
+          "frames": [
+            0,
+            60
+          ],
+          "keys": 3
+        },
+        {
+          "target": "bambo",
+          "type": "prop",
+          "what": "الكعكة تتحط وتتهز بنعومة",
+          "frames": [
+            15,
+            60
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "ثبات مع تنفّس خفيف",
+          "frames": [
+            0,
+            60
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s1v1",
+          "speaker": "bambo",
+          "text": "كعكة!",
+          "emotion": "excited",
+          "energy": 5
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            6,
+            57
+          ],
+          "text": "كعكة!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 2,
+          "cue": "boing",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "ضوء مطبخ أصفر دافي",
+      "visual_prompt": "Pixar-style 3D animated frame. مطبخ دافي. نانا بتحط كعكة كبيرة على الترابيزة. بامبو بينط. Warm cinematic key light (ضوء مطبخ أصفر دافي), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#FF7F95', '#FFD166', '#9BD18B', '#8ECAE6']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "hook": true,
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s2",
+      "frames": [
+        60,
+        165
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "بامبو يغرف قطع كبيرة ويحشي بوقه.",
+      "motion": [
+        {
+          "target": "bambo",
+          "type": "body",
+          "what": "بامبو يغرف بالمعلقة ويأكل بسرعة",
+          "frames": [
+            60,
+            165
+          ],
+          "keys": 3
+        },
+        {
+          "target": "bambo",
+          "type": "face",
+          "what": "خدوده تنتفخ ويضحك",
+          "frames": [
+            86,
+            165
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            60,
+            165
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s2v1",
+          "speaker": "bambo",
+          "text": "هام هام!",
+          "emotion": "playful",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            66,
+            162
+          ],
+          "text": "هام هام!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 62,
+          "cue": "munch",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "ضوء مطبخ أصفر دافي",
+      "visual_prompt": "Pixar-style 3D animated frame. بامبو يغرف قطع كبيرة ويحشي بوقه. Warm cinematic key light (ضوء مطبخ أصفر دافي), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#FF7F95', '#FFD166', '#9BD18B', '#8ECAE6']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s3",
+      "frames": [
+        165,
+        270
+      ],
+      "why": "منعطف عاطفي",
+      "on_screen": "بامبو أكل نص الكعكة وبطنه بتدوّر.",
+      "motion": [
+        {
+          "target": "bambo",
+          "type": "body",
+          "what": "بطن بامبو تتنفخ ويقعد بتقل",
+          "frames": [
+            165,
+            270
+          ],
+          "keys": 3
+        },
+        {
+          "target": "bambo",
+          "type": "face",
+          "what": "وشه يبقى متضايق وناعس",
+          "frames": [
+            191,
+            270
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            165,
+            270
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s3v1",
+          "speaker": "bambo",
+          "text": "أووف... بطني...",
+          "emotion": "worried-soft",
+          "energy": 2
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            171,
+            267
+          ],
+          "text": "بطني!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 167,
+          "cue": "tummy-rumble",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "ضوء مطبخ أصفر دافي",
+      "visual_prompt": "Pixar-style 3D animated frame. بامبو أكل نص الكعكة وبطنه بتدوّر. Warm cinematic key light (ضوء مطبخ أصفر دافي), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#FF7F95', '#FFD166', '#9BD18B', '#8ECAE6']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "turn": true,
+      "consequence": "بطن بامبو تقلت وما قدرش يقوم يرقص مع نانا. النتيجة في جسمه.",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s4",
+      "frames": [
+        270,
+        375
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "نانا تقوم ترقص وبامبو قاعد ما يقدرش يقوم.",
+      "motion": [
+        {
+          "target": "bambo",
+          "type": "body",
+          "what": "نانا ترقص بخفة",
+          "frames": [
+            270,
+            375
+          ],
+          "keys": 3
+        },
+        {
+          "target": "bambo",
+          "type": "body",
+          "what": "بامبو يحاول يقوم ويقع على الكرسي",
+          "frames": [
+            296,
+            375
+          ],
+          "keys": 3
+        },
+        {
+          "target": "bambo",
+          "type": "face",
+          "what": "عيونه حزينة",
+          "frames": [
+            296,
+            375
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            270,
+            375
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s4v1",
+          "speaker": "nana",
+          "text": "تعالى نرقص!",
+          "emotion": "warm",
+          "energy": 3
+        },
+        {
+          "id": "s4v2",
+          "speaker": "bambo",
+          "text": "مش قادر...",
+          "emotion": "worried-soft",
+          "energy": 2
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            276,
+            372
+          ],
+          "text": "مش قادر"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 272,
+          "cue": "chair-creak",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "ضوء مطبخ أصفر دافي",
+      "visual_prompt": "Pixar-style 3D animated frame. نانا تقوم ترقص وبامبو قاعد ما يقدرش يقوم. Warm cinematic key light (ضوء مطبخ أصفر دافي), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#FF7F95', '#FFD166', '#9BD18B', '#8ECAE6']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s5",
+      "frames": [
+        375,
+        480
+      ],
+      "why": "سؤال وسكتة",
+      "on_screen": "بامبو بيبص للكاميرا وأمامه نص كعكة.",
+      "motion": [
+        {
+          "target": "bambo",
+          "type": "face",
+          "what": "بامبو يبص للكاميرا ويفكر",
+          "frames": [
+            375,
+            480
+          ],
+          "keys": 3
+        },
+        {
+          "target": "bambo",
+          "type": "idle",
+          "what": "تنفّس هادي وإيده على بطنه",
+          "frames": [
+            375,
+            480
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            375,
+            480
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s5v1",
+          "speaker": "bambo",
+          "text": "كام شريحة أكل؟",
+          "emotion": "curious",
+          "energy": 3
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            381,
+            477
+          ],
+          "text": "كام شريحة؟"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 377,
+          "cue": "bed-duck",
+          "gain": 0.5
+        },
+        {
+          "frame": 395,
+          "cue": "bed-duck",
+          "gain": 0.1
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "ضوء مطبخ أصفر دافي",
+      "visual_prompt": "Pixar-style 3D animated frame. بامبو بيبص للكاميرا وأمامه نص كعكة. Warm cinematic key light (ضوء مطبخ أصفر دافي), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#FF7F95', '#FFD166', '#9BD18B', '#8ECAE6']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "participation": {
+        "question": "كام شريحة أكل؟",
+        "silence_s": 1.5
+      },
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s6",
+      "frames": [
+        480,
+        585
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "بامبو ياخد شريحة واحدة ويقسم الباقي لنانا والأصحاب.",
+      "motion": [
+        {
+          "target": "bambo",
+          "type": "body",
+          "what": "بامبو يقطع شريحة ويوزّع الباقي",
+          "frames": [
+            480,
+            585
+          ],
+          "keys": 3
+        },
+        {
+          "target": "bambo",
+          "type": "body",
+          "what": "نانا تبتسم وتاخد قطعة",
+          "frames": [
+            506,
+            585
+          ],
+          "keys": 3
+        },
+        {
+          "target": "bambo",
+          "type": "prop",
+          "what": "الكعكة تتقسم لحتت متساوية",
+          "frames": [
+            506,
+            585
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            480,
+            585
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s6v1",
+          "speaker": "nana",
+          "text": "شريحة حلوة.",
+          "emotion": "gentle",
+          "energy": 2
+        },
+        {
+          "id": "s6v2",
+          "speaker": "bambo",
+          "text": "شريحة حلوة!",
+          "emotion": "cheer",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            486,
+            582
+          ],
+          "text": "شريحة حلوة"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 482,
+          "cue": "plate-clink",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "ضوء مطبخ أصفر دافي",
+      "visual_prompt": "Pixar-style 3D animated frame. بامبو ياخد شريحة واحدة ويقسم الباقي لنانا والأصحاب. Warm cinematic key light (ضوء مطبخ أصفر دافي), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#FF7F95', '#FFD166', '#9BD18B', '#8ECAE6']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "refrain": "شريحة حلوة",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s7",
+      "frames": [
+        585,
+        690
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "بامبو ونانا والأصحاب يرقصوا في دايرة.",
+      "motion": [
+        {
+          "target": "bambo",
+          "type": "body",
+          "what": "بامبو يرقص ويلف بخفة",
+          "frames": [
+            585,
+            690
+          ],
+          "keys": 3
+        },
+        {
+          "target": "bambo",
+          "type": "body",
+          "what": "نانا والأصحاب يرقصوا معاه",
+          "frames": [
+            611,
+            690
+          ],
+          "keys": 3
+        },
+        {
+          "target": "bambo",
+          "type": "fx",
+          "what": "فقاقيع ملونة",
+          "frames": [
+            611,
+            690
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            585,
+            690
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s7v1",
+          "speaker": "bambo",
+          "text": "شريحة حلوة!",
+          "emotion": "excited",
+          "energy": 5
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            591,
+            687
+          ],
+          "text": "شريحة حلوة"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 587,
+          "cue": "dance-beat",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "ضوء مطبخ أصفر دافي",
+      "visual_prompt": "Pixar-style 3D animated frame. بامبو ونانا والأصحاب يرقصوا في دايرة. Warm cinematic key light (ضوء مطبخ أصفر دافي), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#FF7F95', '#FFD166', '#9BD18B', '#8ECAE6']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "refrain": "شريحة حلوة",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s8",
+      "frames": [
+        690,
+        765
+      ],
+      "why": "هبوط هادي",
+      "on_screen": "الليل. بامبو في حضن نانا، شبعان مرتاح.",
+      "motion": [
+        {
+          "target": "bambo",
+          "type": "body",
+          "what": "بامبو يتسند على نانا ويتثاءب",
+          "frames": [
+            690,
+            765
+          ],
+          "keys": 3
+        },
+        {
+          "target": "bambo",
+          "type": "face",
+          "what": "عيونه تتقفل",
+          "frames": [
+            708,
+            765
+          ],
+          "keys": 3
+        },
+        {
+          "target": "bambo",
+          "type": "fx",
+          "what": "نجوم من الشباك",
+          "frames": [
+            708,
+            765
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "ثبات مع تنفّس خفيف",
+          "frames": [
+            690,
+            765
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s8v1",
+          "speaker": "bambo",
+          "text": "شريحة... حلوة...",
+          "emotion": "sleepy",
+          "energy": 1
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            696,
+            762
+          ],
+          "text": "شريحة حلوة"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 692,
+          "cue": "soft-chime",
+          "gain": 0.25
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "ضوء مطبخ أصفر دافي",
+      "visual_prompt": "Pixar-style 3D animated frame. الليل. بامبو في حضن نانا، شبعان مرتاح. Warm cinematic key light (ضوء مطبخ أصفر دافي), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#FF7F95', '#FFD166', '#9BD18B', '#8ECAE6']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "calm_close": true,
+      "flashes_per_second": 0
+    }
+  ]
+}

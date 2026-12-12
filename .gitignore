@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+# صوت التلاوة مش بيتحط في الريبو (حقوقه للتالي). بيتنزّل بـ tools/ayah_audio.py
+assets/verses/*.mp3
+assets/verses/*.wav
+*.wav
+*.mp4

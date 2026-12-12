@@ -1,0 +1,792 @@
+{
+  "film": "ep09_the-locked-box",
+  "title_ar": "الصندوق المقفول",
+  "age_band": "6-10",
+  "age_note": "٦ لـ ١٠",
+  "fps": 30,
+  "canvas": [
+    1920,
+    1080
+  ],
+  "look": {
+    "style": "Pixar-like target (إخراج مستهدف، مش 3D حقيقي: شوف README)",
+    "lighting": "شعاع شمس علّية ذهبي؛ إضاءة مفتاح دافية، فيل ناعم",
+    "depth_of_field": "shallow",
+    "shape_language": "أشكال مدوّرة جذابة، عيون كبيرة معبّرة، سيلويت واضح",
+    "palette": {
+      "background": "#F7E3C3",
+      "character_main": "#3B2A24",
+      "accents": [
+        "#C8553D",
+        "#F4D58D",
+        "#588B8B",
+        "#FFB4A2"
+      ]
+    }
+  },
+  "characters": [
+    {
+      "id": "noor",
+      "name": "نور",
+      "desc": "بنت أرنبة صغيرة بضفيرتين وعيون كبيرة",
+      "voice": {
+        "pitch_st": 5,
+        "rate_wpm": 110,
+        "timbre": "بنت مرحة"
+      }
+    },
+    {
+      "id": "teta",
+      "name": "تيتة",
+      "desc": "جدة أرنبة بنظارة وشال أزرق",
+      "voice": {
+        "pitch_st": -3,
+        "rate_wpm": 76,
+        "timbre": "جدة/جد دافي"
+      }
+    }
+  ],
+  "voice_cast": [
+    {
+      "id": "noor",
+      "role": "character",
+      "pitch_st": 5,
+      "rate_wpm": 110,
+      "timbre": "بنت مرحة"
+    },
+    {
+      "id": "teta",
+      "role": "character",
+      "pitch_st": -3,
+      "rate_wpm": 76,
+      "timbre": "جدة/جد دافي"
+    }
+  ],
+  "story": {
+    "one_line": "نور: عايز تعرف إيه في الصندوق، بس بتتسرع في الفضول. الحل: سألت جدتها فاتفتح الصندوق بحكاية.",
+    "spine": {
+      "once": "نور بنت فضولية",
+      "every_day": "بتحب تعرف كل حاجة",
+      "one_day": "لقت صندوق مقفول في العلّية",
+      "b1": "كسرت القفل وتوقفت النغمة",
+      "b2": "خجلت وكانت هتتجاهله خالص",
+      "until": "سألت جدتها فاتفتح الصندوق بحكاية"
+    },
+    "want": "تعرف إيه في الصندوق",
+    "flaw": "بتتسرع في الفضول",
+    "stakes": "لو كسرت القفل هتزعل جدتها، ولو تجاهلته هتخسر الحكاية",
+    "virtue": {
+      "name": "الفضول الأمين",
+      "mean": "يسأل بإذن ويحترم الخصوصية",
+      "excess": "تطفّل: يفتح اللي مش بتاعه",
+      "deficiency": "لا مبالاة: ما يسألش ولا يهتم"
+    },
+    "moral_shown": {
+      "shot": "s4",
+      "how": "لما نور تكسر القفل النغمة بتقف وجدتها بتتأثر. لما تسأل الصندوق بيتفتح والنغمة بترجع بحكاية."
+    },
+    "emotional_turn_shot": "s4",
+    "calm_landing_shot": "s8",
+    "hook_shot": "s1"
+  },
+  "verses": [],
+  "credits": [],
+  "shots": [
+    {
+      "id": "s1",
+      "frames": [
+        0,
+        60
+      ],
+      "why": "خطاف",
+      "on_screen": "علّية دافية فيها ضوء الشباك. نور تفتح الباب.",
+      "motion": [
+        {
+          "target": "noor",
+          "type": "body",
+          "what": "نور تدخل وتنط بخفة",
+          "frames": [
+            0,
+            60
+          ],
+          "keys": 3
+        },
+        {
+          "target": "noor",
+          "type": "prop",
+          "what": "الغبار يطير في ضوء الشمس",
+          "frames": [
+            15,
+            60
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "ثبات مع تنفّس خفيف",
+          "frames": [
+            0,
+            60
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s1v1",
+          "speaker": "noor",
+          "text": "إيه ده؟!",
+          "emotion": "excited",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            6,
+            57
+          ],
+          "text": "إيه ده؟!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 2,
+          "cue": "boing",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "شعاع شمس علّية ذهبي",
+      "visual_prompt": "Pixar-style 3D animated frame. علّية دافية فيها ضوء الشباك. نور تفتح الباب. Warm cinematic key light (شعاع شمس علّية ذهبي), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#C8553D', '#F4D58D', '#588B8B', '#FFB4A2']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "hook": true,
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s2",
+      "frames": [
+        60,
+        180
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "صندوق خشب بقفل صغير. نور تقرّب وتلمسه.",
+      "motion": [
+        {
+          "target": "noor",
+          "type": "body",
+          "what": "نور تقرّب وتلمس القفل",
+          "frames": [
+            60,
+            180
+          ],
+          "keys": 3
+        },
+        {
+          "target": "noor",
+          "type": "face",
+          "what": "عيونها تتسع بفضول",
+          "frames": [
+            90,
+            180
+          ],
+          "keys": 3
+        },
+        {
+          "target": "noor",
+          "type": "prop",
+          "what": "القفل يلمع",
+          "frames": [
+            90,
+            180
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            60,
+            180
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s2v1",
+          "speaker": "noor",
+          "text": "أكيد فيه حاجة حلوة.",
+          "emotion": "playful",
+          "energy": 3
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            66,
+            177
+          ],
+          "text": "فيه حاجة حلوة"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 62,
+          "cue": "wood-tap",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "شعاع شمس علّية ذهبي",
+      "visual_prompt": "Pixar-style 3D animated frame. صندوق خشب بقفل صغير. نور تقرّب وتلمسه. Warm cinematic key light (شعاع شمس علّية ذهبي), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#C8553D', '#F4D58D', '#588B8B', '#FFB4A2']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s3",
+      "frames": [
+        180,
+        300
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "نور تشد القفل بقوة فيتكسر. نغمة علبة موسيقى تقف.",
+      "motion": [
+        {
+          "target": "noor",
+          "type": "body",
+          "what": "نور تشد القفل بإيديها",
+          "frames": [
+            180,
+            300
+          ],
+          "keys": 3
+        },
+        {
+          "target": "noor",
+          "type": "prop",
+          "what": "القفل يتكسر ويقع",
+          "frames": [
+            210,
+            300
+          ],
+          "keys": 3
+        },
+        {
+          "target": "noor",
+          "type": "fx",
+          "what": "نغمة الموسيقى تقف فجأة بهدوء",
+          "frames": [
+            210,
+            300
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            180,
+            300
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s3v1",
+          "speaker": "noor",
+          "text": "أوه...",
+          "emotion": "surprised",
+          "energy": 3
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            186,
+            297
+          ],
+          "text": "أوه..."
+        }
+      ],
+      "sound": [
+        {
+          "frame": 182,
+          "cue": "lock-snap",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "شعاع شمس علّية ذهبي",
+      "visual_prompt": "Pixar-style 3D animated frame. نور تشد القفل بقوة فيتكسر. نغمة علبة موسيقى تقف. Warm cinematic key light (شعاع شمس علّية ذهبي), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#C8553D', '#F4D58D', '#588B8B', '#FFB4A2']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s4",
+      "frames": [
+        300,
+        420
+      ],
+      "why": "منعطف عاطفي",
+      "on_screen": "تيتة تدخل وتشوف القفل المكسور. وشها هادي ومتأثر.",
+      "motion": [
+        {
+          "target": "noor",
+          "type": "body",
+          "what": "تيتة تقف عند الباب وتنظر",
+          "frames": [
+            300,
+            420
+          ],
+          "keys": 3
+        },
+        {
+          "target": "noor",
+          "type": "face",
+          "what": "نور تتجمد وتحس بالذنب",
+          "frames": [
+            330,
+            420
+          ],
+          "keys": 3
+        },
+        {
+          "target": "noor",
+          "type": "face",
+          "what": "تيتة تبتسم بحزن لطيف",
+          "frames": [
+            330,
+            420
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            300,
+            420
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s4v1",
+          "speaker": "teta",
+          "text": "ده كان سر صغير...",
+          "emotion": "worried-soft",
+          "energy": 2
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            306,
+            417
+          ],
+          "text": "سر صغير"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 302,
+          "cue": "soft-sigh",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "شعاع شمس علّية ذهبي",
+      "visual_prompt": "Pixar-style 3D animated frame. تيتة تدخل وتشوف القفل المكسور. وشها هادي ومتأثر. Warm cinematic key light (شعاع شمس علّية ذهبي), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#C8553D', '#F4D58D', '#588B8B', '#FFB4A2']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "turn": true,
+      "consequence": "القفل اتكسر والنغمة وقفت. جدتها ما زعقتش، بس وشها متأثر. نور حست إنها كسرت حاجة أغلى من القفل.",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s5",
+      "frames": [
+        420,
+        540
+      ],
+      "why": "سؤال وسكتة",
+      "on_screen": "نور تبص للكاميرا وتبص للصندوق.",
+      "motion": [
+        {
+          "target": "noor",
+          "type": "face",
+          "what": "نور تبص للكاميرا وتفكر",
+          "frames": [
+            420,
+            540
+          ],
+          "keys": 3
+        },
+        {
+          "target": "noor",
+          "type": "idle",
+          "what": "تنفّس بطيء وإيدها بتترجع",
+          "frames": [
+            420,
+            540
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            420,
+            540
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s5v1",
+          "speaker": "noor",
+          "text": "كنت المفروض أسأل.",
+          "emotion": "curious",
+          "energy": 3
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            426,
+            537
+          ],
+          "text": "المفروض أسأل"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 422,
+          "cue": "bed-duck",
+          "gain": 0.5
+        },
+        {
+          "frame": 440,
+          "cue": "bed-duck",
+          "gain": 0.1
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "شعاع شمس علّية ذهبي",
+      "visual_prompt": "Pixar-style 3D animated frame. نور تبص للكاميرا وتبص للصندوق. Warm cinematic key light (شعاع شمس علّية ذهبي), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#C8553D', '#F4D58D', '#588B8B', '#FFB4A2']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "participation": {
+        "question": "كنت المفروض أسأل.",
+        "silence_s": 1.5
+      },
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s6",
+      "frames": [
+        540,
+        660
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "نور تقرّب من تيتة وتسأل بإذنها.",
+      "motion": [
+        {
+          "target": "noor",
+          "type": "body",
+          "what": "نور تمسك إيد تيتة وتقول بإذنك",
+          "frames": [
+            540,
+            660
+          ],
+          "keys": 3
+        },
+        {
+          "target": "noor",
+          "type": "face",
+          "what": "تيتة تبتسم وتميل لها",
+          "frames": [
+            570,
+            660
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            540,
+            660
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s6v1",
+          "speaker": "noor",
+          "text": "بإذنك يا تيتة؟",
+          "emotion": "gentle",
+          "energy": 2
+        },
+        {
+          "id": "s6v2",
+          "speaker": "teta",
+          "text": "بإذن الله.",
+          "emotion": "warm",
+          "energy": 3
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            546,
+            657
+          ],
+          "text": "بإذنك"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 542,
+          "cue": "soft-chime",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "شعاع شمس علّية ذهبي",
+      "visual_prompt": "Pixar-style 3D animated frame. نور تقرّب من تيتة وتسأل بإذنها. Warm cinematic key light (شعاع شمس علّية ذهبي), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#C8553D', '#F4D58D', '#588B8B', '#FFB4A2']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "refrain": "بإذنك",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s7",
+      "frames": [
+        660,
+        810
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "تيتة تفتح الصندوق وتطلع علبة الموسيقى. النغمة ترجع.",
+      "motion": [
+        {
+          "target": "noor",
+          "type": "body",
+          "what": "تيتة تفتح الصندوق وتطلع علبة موسيقى",
+          "frames": [
+            660,
+            810
+          ],
+          "keys": 3
+        },
+        {
+          "target": "noor",
+          "type": "prop",
+          "what": "العلبة تدور والنغمة ترجع",
+          "frames": [
+            697,
+            810
+          ],
+          "keys": 3
+        },
+        {
+          "target": "noor",
+          "type": "fx",
+          "what": "ضوء ذهبي يملأ العلّية",
+          "frames": [
+            697,
+            810
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            660,
+            810
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s7v1",
+          "speaker": "teta",
+          "text": "دي من جدّي...",
+          "emotion": "warm",
+          "energy": 3
+        },
+        {
+          "id": "s7v2",
+          "speaker": "noor",
+          "text": "بإذنك.",
+          "emotion": "cheer",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            666,
+            807
+          ],
+          "text": "بإذنك"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 662,
+          "cue": "music-box",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "شعاع شمس علّية ذهبي",
+      "visual_prompt": "Pixar-style 3D animated frame. تيتة تفتح الصندوق وتطلع علبة الموسيقى. النغمة ترجع. Warm cinematic key light (شعاع شمس علّية ذهبي), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#C8553D', '#F4D58D', '#588B8B', '#FFB4A2']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "refrain": "بإذنك",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s8",
+      "frames": [
+        810,
+        900
+      ],
+      "why": "هبوط هادي",
+      "on_screen": "نور وتيتة بيسمعوا النغمة قاعدين جنب الصندوق.",
+      "motion": [
+        {
+          "target": "noor",
+          "type": "body",
+          "what": "نور تسند راسها على كتف تيتة",
+          "frames": [
+            810,
+            900
+          ],
+          "keys": 3
+        },
+        {
+          "target": "noor",
+          "type": "face",
+          "what": "عيونهم تتقفل",
+          "frames": [
+            832,
+            900
+          ],
+          "keys": 3
+        },
+        {
+          "target": "noor",
+          "type": "prop",
+          "what": "علبة الموسيقى تبطأ",
+          "frames": [
+            832,
+            900
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "ثبات مع تنفّس خفيف",
+          "frames": [
+            810,
+            900
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s8v1",
+          "speaker": "noor",
+          "text": "بإذنك...",
+          "emotion": "sleepy",
+          "energy": 1
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            816,
+            897
+          ],
+          "text": "بإذنك"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 812,
+          "cue": "music-box-slow",
+          "gain": 0.25
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "شعاع شمس علّية ذهبي",
+      "visual_prompt": "Pixar-style 3D animated frame. نور وتيتة بيسمعوا النغمة قاعدين جنب الصندوق. Warm cinematic key light (شعاع شمس علّية ذهبي), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#C8553D', '#F4D58D', '#588B8B', '#FFB4A2']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "refrain": "بإذنك",
+      "calm_close": true,
+      "flashes_per_second": 0
+    }
+  ]
+}

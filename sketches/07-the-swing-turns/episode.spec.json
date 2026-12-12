@@ -1,0 +1,826 @@
+{
+  "film": "ep07_the-swing-turns",
+  "title_ar": "أرجوحة الدور",
+  "age_band": "6-10",
+  "age_note": "٦ لـ ١٠",
+  "fps": 30,
+  "canvas": [
+    1920,
+    1080
+  ],
+  "look": {
+    "style": "Pixar-like target (إخراج مستهدف، مش 3D حقيقي: شوف README)",
+    "lighting": "شمس حديقة تميل للمغرب؛ إضاءة مفتاح دافية، فيل ناعم",
+    "depth_of_field": "shallow",
+    "shape_language": "أشكال مدوّرة جذابة، عيون كبيرة معبّرة، سيلويت واضح",
+    "palette": {
+      "background": "#DFF3E4",
+      "character_main": "#3A2E39",
+      "accents": [
+        "#E76F51",
+        "#F4A261",
+        "#2A9D8F",
+        "#264653"
+      ]
+    }
+  },
+  "characters": [
+    {
+      "id": "rima",
+      "name": "ريما",
+      "desc": "ثعلبة صغيرة سريعة بديل أحمر كبير",
+      "voice": {
+        "pitch_st": 5,
+        "rate_wpm": 110,
+        "timbre": "بنت مرحة"
+      }
+    },
+    {
+      "id": "omar",
+      "name": "عمر",
+      "desc": "دب صغير قوي وهادي",
+      "voice": {
+        "pitch_st": -1,
+        "rate_wpm": 100,
+        "timbre": "ولد/بنت أكبر هادي"
+      }
+    },
+    {
+      "id": "mimo",
+      "name": "ميمو",
+      "desc": "قنفذ صغير خجول",
+      "voice": {
+        "pitch_st": 8,
+        "rate_wpm": 125,
+        "timbre": "طفل/طفلة صغيرة مرحة"
+      }
+    }
+  ],
+  "voice_cast": [
+    {
+      "id": "rima",
+      "role": "character",
+      "pitch_st": 5,
+      "rate_wpm": 110,
+      "timbre": "بنت مرحة"
+    },
+    {
+      "id": "omar",
+      "role": "character",
+      "pitch_st": -1,
+      "rate_wpm": 100,
+      "timbre": "ولد/بنت أكبر هادي"
+    },
+    {
+      "id": "mimo",
+      "role": "character",
+      "pitch_st": 8,
+      "rate_wpm": 125,
+      "timbre": "طفل/طفلة صغيرة مرحة"
+    }
+  ],
+  "story": {
+    "one_line": "ريما: عايز كل واحد يلعب بالأرجوحة، بس كل واحد بيحل بطريقة ظالمة. الحل: عملوا ساعة رمل وكل واحد ليه دوره.",
+    "spine": {
+      "once": "في حديقة فيها أرجوحة واحدة",
+      "every_day": "الأصحاب بيتخانقوا عليها",
+      "one_day": "ريما سبقت وأخدتها",
+      "b1": "ريما فضلت مؤرجحة والباقي زعل",
+      "b2": "ميمو تنازل عن دوره وفضل بره",
+      "until": "عملوا ساعة رمل وكل واحد ليه دوره"
+    },
+    "want": "كل واحد يلعب بالأرجوحة",
+    "flaw": "كل واحد بيحل بطريقة ظالمة",
+    "stakes": "لو واحد أخدها هيفضل لوحده، ولو واحد اتنازل هيتظلم",
+    "virtue": {
+      "name": "العدل",
+      "mean": "دور متساوي للكل ومنهم نفسه",
+      "excess": "ظلم الغير: ياخد الأرجوحة كلها",
+      "deficiency": "ظلم النفس: يتنازل عن دوره ويقعد بره"
+    },
+    "moral_shown": {
+      "shot": "s4",
+      "how": "لما ريما تاخدها كلها بيمشوا، ولما ميمو يتنازل بيقعد بره. ساعة الرمل بس هي اللي بتخلّي الكل يلعب."
+    },
+    "emotional_turn_shot": "s4",
+    "calm_landing_shot": "s8",
+    "hook_shot": "s1"
+  },
+  "verses": [],
+  "credits": [],
+  "shots": [
+    {
+      "id": "s1",
+      "frames": [
+        0,
+        60
+      ],
+      "why": "خطاف",
+      "on_screen": "حديقة مشمسة. أرجوحة واحدة. تلات أصحاب بيجروا.",
+      "motion": [
+        {
+          "target": "rima",
+          "type": "body",
+          "what": "ريما وعمر وميمو يجروا نحو الأرجوحة",
+          "frames": [
+            0,
+            60
+          ],
+          "keys": 3
+        },
+        {
+          "target": "rima",
+          "type": "prop",
+          "what": "الأرجوحة تتحرك بالريح",
+          "frames": [
+            15,
+            60
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "ثبات مع تنفّس خفيف",
+          "frames": [
+            0,
+            60
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s1v1",
+          "speaker": "rima",
+          "text": "أنا الأول!",
+          "emotion": "excited",
+          "energy": 5
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            6,
+            57
+          ],
+          "text": "أنا الأول!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 2,
+          "cue": "boing",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "شمس حديقة تميل للمغرب",
+      "visual_prompt": "Pixar-style 3D animated frame. حديقة مشمسة. أرجوحة واحدة. تلات أصحاب بيجروا. Warm cinematic key light (شمس حديقة تميل للمغرب), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E76F51', '#F4A261', '#2A9D8F', '#264653']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "hook": true,
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s2",
+      "frames": [
+        60,
+        180
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "ريما تسبقهم وتقعد وتتأرجح عالياً.",
+      "motion": [
+        {
+          "target": "rima",
+          "type": "body",
+          "what": "ريما تتأرجح وتضحك وتزيد الارتفاع",
+          "frames": [
+            60,
+            180
+          ],
+          "keys": 3
+        },
+        {
+          "target": "rima",
+          "type": "body",
+          "what": "عمر وميمو يقفوا بجنبها ويتفرجوا",
+          "frames": [
+            90,
+            180
+          ],
+          "keys": 3
+        },
+        {
+          "target": "rima",
+          "type": "face",
+          "what": "وشوشهم تضيق",
+          "frames": [
+            90,
+            180
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            60,
+            180
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s2v1",
+          "speaker": "omar",
+          "text": "دوري إمتى؟",
+          "emotion": "curious",
+          "energy": 3
+        },
+        {
+          "id": "s2v2",
+          "speaker": "rima",
+          "text": "استنوا!",
+          "emotion": "playful",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            66,
+            177
+          ],
+          "text": "استنوا!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 62,
+          "cue": "swing-creak",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "شمس حديقة تميل للمغرب",
+      "visual_prompt": "Pixar-style 3D animated frame. ريما تسبقهم وتقعد وتتأرجح عالياً. Warm cinematic key light (شمس حديقة تميل للمغرب), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E76F51', '#F4A261', '#2A9D8F', '#264653']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s3",
+      "frames": [
+        180,
+        300
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "ريما بتفضل تتأرجح وعمر يقعد زعلان ويشيل راسه.",
+      "motion": [
+        {
+          "target": "rima",
+          "type": "body",
+          "what": "ريما تتأرجح لوحدها",
+          "frames": [
+            180,
+            300
+          ],
+          "keys": 3
+        },
+        {
+          "target": "rima",
+          "type": "body",
+          "what": "عمر يقعد ويضم ركبه",
+          "frames": [
+            210,
+            300
+          ],
+          "keys": 3
+        },
+        {
+          "target": "rima",
+          "type": "face",
+          "what": "وشه حزين وساكت",
+          "frames": [
+            210,
+            300
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            180,
+            300
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s3v1",
+          "speaker": "omar",
+          "text": "مفيش فايدة.",
+          "emotion": "worried-soft",
+          "energy": 2
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            186,
+            297
+          ],
+          "text": "مفيش فايدة"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 182,
+          "cue": "wind-soft",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "شمس حديقة تميل للمغرب",
+      "visual_prompt": "Pixar-style 3D animated frame. ريما بتفضل تتأرجح وعمر يقعد زعلان ويشيل راسه. Warm cinematic key light (شمس حديقة تميل للمغرب), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E76F51', '#F4A261', '#2A9D8F', '#264653']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s4",
+      "frames": [
+        300,
+        420
+      ],
+      "why": "منعطف عاطفي",
+      "on_screen": "ميمو يتنازل ويمشي وراه ظله بيصغر. الحديقة بتفضى.",
+      "motion": [
+        {
+          "target": "rima",
+          "type": "body",
+          "what": "ميمو يلف ويمشي ببطء",
+          "frames": [
+            300,
+            420
+          ],
+          "keys": 3
+        },
+        {
+          "target": "rima",
+          "type": "fx",
+          "what": "ظل طويل يمتد والحديقة تهدا",
+          "frames": [
+            330,
+            420
+          ],
+          "keys": 3
+        },
+        {
+          "target": "rima",
+          "type": "face",
+          "what": "ريما تبص حواليها وتلاقي نفسها لوحدها",
+          "frames": [
+            330,
+            420
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            300,
+            420
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s4v1",
+          "speaker": "mimo",
+          "text": "أنا مش مهم...",
+          "emotion": "worried-soft",
+          "energy": 1
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            306,
+            417
+          ],
+          "text": "أنا مش مهم"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 302,
+          "cue": "empty-park",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "شمس حديقة تميل للمغرب",
+      "visual_prompt": "Pixar-style 3D animated frame. ميمو يتنازل ويمشي وراه ظله بيصغر. الحديقة بتفضى. Warm cinematic key light (شمس حديقة تميل للمغرب), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E76F51', '#F4A261', '#2A9D8F', '#264653']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "turn": true,
+      "consequence": "الحديقة فضيت، وريما بقت لوحدها على الأرجوحة، وميمو مشي. الفراغ هو النتيجة.",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s5",
+      "frames": [
+        420,
+        540
+      ],
+      "why": "سؤال وسكتة",
+      "on_screen": "ريما بتبص للكاميرا والأرجوحة بتبطّأ.",
+      "motion": [
+        {
+          "target": "rima",
+          "type": "face",
+          "what": "ريما تبص للكاميرا وتفكر",
+          "frames": [
+            420,
+            540
+          ],
+          "keys": 3
+        },
+        {
+          "target": "rima",
+          "type": "idle",
+          "what": "الأرجوحة تتأرجح ببطء وتهدا",
+          "frames": [
+            420,
+            540
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            420,
+            540
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s5v1",
+          "speaker": "rima",
+          "text": "إزاي نلعب كلنا؟",
+          "emotion": "curious",
+          "energy": 3
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            426,
+            537
+          ],
+          "text": "إزاي كلنا؟"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 422,
+          "cue": "bed-duck",
+          "gain": 0.5
+        },
+        {
+          "frame": 440,
+          "cue": "bed-duck",
+          "gain": 0.1
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "شمس حديقة تميل للمغرب",
+      "visual_prompt": "Pixar-style 3D animated frame. ريما بتبص للكاميرا والأرجوحة بتبطّأ. Warm cinematic key light (شمس حديقة تميل للمغرب), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E76F51', '#F4A261', '#2A9D8F', '#264653']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "participation": {
+        "question": "إزاي نلعب كلنا؟",
+        "silence_s": 1.5
+      },
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s6",
+      "frames": [
+        540,
+        660
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "ريما تنادي الأصحاب ويطلعوا ساعة رمل من الجيب.",
+      "motion": [
+        {
+          "target": "rima",
+          "type": "body",
+          "what": "ريما تجري وتنده الأصحاب",
+          "frames": [
+            540,
+            660
+          ],
+          "keys": 3
+        },
+        {
+          "target": "rima",
+          "type": "prop",
+          "what": "ساعة رمل تتحط على الشجرة والرمل ينزل",
+          "frames": [
+            570,
+            660
+          ],
+          "keys": 3
+        },
+        {
+          "target": "rima",
+          "type": "face",
+          "what": "عمر وميمو يبتسموا",
+          "frames": [
+            570,
+            660
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            540,
+            660
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s6v1",
+          "speaker": "rima",
+          "text": "دورك ودوري!",
+          "emotion": "cheer",
+          "energy": 4
+        },
+        {
+          "id": "s6v2",
+          "speaker": "omar",
+          "text": "دورك ودوري!",
+          "emotion": "excited",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            546,
+            657
+          ],
+          "text": "دورك ودوري"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 542,
+          "cue": "sand-fall",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "شمس حديقة تميل للمغرب",
+      "visual_prompt": "Pixar-style 3D animated frame. ريما تنادي الأصحاب ويطلعوا ساعة رمل من الجيب. Warm cinematic key light (شمس حديقة تميل للمغرب), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E76F51', '#F4A261', '#2A9D8F', '#264653']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "refrain": "دورك ودوري",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s7",
+      "frames": [
+        660,
+        780
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "كل واحد بيتأرجح لما الرمل ينزل. ميمو في دوره بيضحك.",
+      "motion": [
+        {
+          "target": "rima",
+          "type": "body",
+          "what": "الأصحاب يتبادلوا الأرجوحة كل ما الرمل يخلص",
+          "frames": [
+            660,
+            780
+          ],
+          "keys": 3
+        },
+        {
+          "target": "rima",
+          "type": "body",
+          "what": "ميمو يتأرجح ويضحك",
+          "frames": [
+            690,
+            780
+          ],
+          "keys": 3
+        },
+        {
+          "target": "rima",
+          "type": "prop",
+          "what": "ساعة الرمل تتقلب",
+          "frames": [
+            690,
+            780
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            660,
+            780
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s7v1",
+          "speaker": "mimo",
+          "text": "دوري!",
+          "emotion": "cheer",
+          "energy": 5
+        },
+        {
+          "id": "s7v2",
+          "speaker": "rima",
+          "text": "دورك ودوري!",
+          "emotion": "excited",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            666,
+            777
+          ],
+          "text": "دورك ودوري"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 662,
+          "cue": "swing-joy",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "شمس حديقة تميل للمغرب",
+      "visual_prompt": "Pixar-style 3D animated frame. كل واحد بيتأرجح لما الرمل ينزل. ميمو في دوره بيضحك. Warm cinematic key light (شمس حديقة تميل للمغرب), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E76F51', '#F4A261', '#2A9D8F', '#264653']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "refrain": "دورك ودوري",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s8",
+      "frames": [
+        780,
+        870
+      ],
+      "why": "هبوط هادي",
+      "on_screen": "المغرب. الأصحاب جنب بعض، ساعة الرمل بتنقط.",
+      "motion": [
+        {
+          "target": "rima",
+          "type": "body",
+          "what": "الأصحاب يقعدوا جنب بعض",
+          "frames": [
+            780,
+            870
+          ],
+          "keys": 3
+        },
+        {
+          "target": "rima",
+          "type": "face",
+          "what": "عيونهم تتقفل",
+          "frames": [
+            802,
+            870
+          ],
+          "keys": 3
+        },
+        {
+          "target": "rima",
+          "type": "prop",
+          "what": "آخر حبات الرمل تنزل",
+          "frames": [
+            802,
+            870
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "ثبات مع تنفّس خفيف",
+          "frames": [
+            780,
+            870
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s8v1",
+          "speaker": "rima",
+          "text": "دورك... ودوري...",
+          "emotion": "sleepy",
+          "energy": 1
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            786,
+            867
+          ],
+          "text": "دورك ودوري"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 782,
+          "cue": "soft-chime",
+          "gain": 0.25
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "شمس حديقة تميل للمغرب",
+      "visual_prompt": "Pixar-style 3D animated frame. المغرب. الأصحاب جنب بعض، ساعة الرمل بتنقط. Warm cinematic key light (شمس حديقة تميل للمغرب), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E76F51', '#F4A261', '#2A9D8F', '#264653']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "refrain": "دورك ودوري",
+      "calm_close": true,
+      "flashes_per_second": 0
+    }
+  ]
+}

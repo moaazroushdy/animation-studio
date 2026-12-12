@@ -1,0 +1,17 @@
+{
+  "_note": "قواعد تشغيل مبدئية، مش نتائج دراسات. غيّرها بعد ما تختبر على جمهورك. المصدر والدرجة في skills/*/SKILL.md.",
+  "age_bands": {
+    "3-6":  {"max_shot_s": 4.0, "min_shot_s": 1.0, "needs_participation_beat": true,  "max_words_per_caption": 4},
+    "6-10": {"max_shot_s": 6.0, "min_shot_s": 1.0, "needs_participation_beat": false, "max_words_per_caption": 6}
+  },
+  "first_shot_max_s": 2.5,
+  "hook_event_by_s": 1.0,
+  "max_accent_colors": 5,
+  "min_figure_bg_contrast": 4.5,
+  "max_flashes_per_second": 3,
+  "min_duration_s": 10,
+  "max_duration_s": 600,
+  "min_refrain_repeats": 2,
+  "participation_pause_min_s": 1.0,
+  "closing_calm_required": true
+}

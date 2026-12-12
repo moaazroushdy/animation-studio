@@ -1,0 +1,774 @@
+{
+  "film": "ep10_bubu-and-the-quiet-stars",
+  "title_ar": "بوبو وليلة النجوم الهادية",
+  "age_band": "3-6",
+  "age_note": "للنوم، يصلح لحد ١٠",
+  "fps": 30,
+  "canvas": [
+    1920,
+    1080
+  ],
+  "look": {
+    "style": "Pixar-like target (إخراج مستهدف، مش 3D حقيقي: شوف README)",
+    "lighting": "ضوء قمر أزرق دافي ونجمة صفراء ناعمة؛ إضاءة مفتاح دافية، فيل ناعم",
+    "depth_of_field": "shallow",
+    "shape_language": "أشكال مدوّرة جذابة، عيون كبيرة معبّرة، سيلويت واضح",
+    "palette": {
+      "background": "#1E2A5A",
+      "character_main": "#F4E4C1",
+      "accents": [
+        "#FFD166",
+        "#9D8DF1",
+        "#FF8FA3",
+        "#7BDFF2"
+      ]
+    }
+  },
+  "characters": [
+    {
+      "id": "bubu",
+      "name": "بوبو",
+      "desc": "بومة صغيرة بريش بني ناعم وعيون ذهبية كبيرة",
+      "voice": {
+        "pitch_st": 8,
+        "rate_wpm": 125,
+        "timbre": "طفل/طفلة صغيرة مرحة"
+      }
+    },
+    {
+      "id": "tuti",
+      "name": "توتي",
+      "desc": "أرنب صغير ناعس",
+      "voice": {
+        "pitch_st": -1,
+        "rate_wpm": 100,
+        "timbre": "ولد/بنت أكبر هادي"
+      }
+    }
+  ],
+  "voice_cast": [
+    {
+      "id": "bubu",
+      "role": "character",
+      "pitch_st": 8,
+      "rate_wpm": 125,
+      "timbre": "طفل/طفلة صغيرة مرحة"
+    },
+    {
+      "id": "tuti",
+      "role": "character",
+      "pitch_st": -1,
+      "rate_wpm": 100,
+      "timbre": "ولد/بنت أكبر هادي"
+    }
+  ],
+  "story": {
+    "one_line": "بوبو: عايز نجوم أكتر، بس مش شايفة اللي عندها. الحل: رجّعت نجمتها وشكرتها فهدت الدنيا.",
+    "spine": {
+      "once": "بوبو بومة صغيرة عندها نجمة صغيرة",
+      "every_day": "بتبصلها قبل النوم",
+      "one_day": "شافت سما تانية مليانة نجوم",
+      "b1": "اتمنت كل النجوم فالسما نورت أوي",
+      "b2": "الأصحاب ما قدروش ينامو",
+      "until": "رجّعت نجمتها وشكرتها فهدت الدنيا"
+    },
+    "want": "نجوم أكتر",
+    "flaw": "مش شايفة اللي عندها",
+    "stakes": "لو فضلت عايزة كل النجوم الليل مش هيبقى ليل، ولو استهانت بنجمتها هتفضل مش مبسوطة",
+    "virtue": {
+      "name": "القناعة والشكر",
+      "mean": "يشكر على اللي عنده ويحب الباقي",
+      "excess": "جشع: عايز كل النجوم",
+      "deficiency": "جحود: يستهين بنجمته الصغيرة"
+    },
+    "moral_shown": {
+      "shot": "s4",
+      "how": "لما يتمنى كل النجوم، الليل ماعادش ليل والكل صاحي. لما يشكر نجمته بس، الدنيا هدت وكلهم ناموا."
+    },
+    "emotional_turn_shot": "s4",
+    "calm_landing_shot": "s8",
+    "hook_shot": "s1"
+  },
+  "verses": [],
+  "credits": [],
+  "shots": [
+    {
+      "id": "s1",
+      "frames": [
+        0,
+        60
+      ],
+      "why": "خطاف",
+      "on_screen": "سما زرقا غامقة. بوبو بتفرد جناحها وتشاور على نجمة صغيرة.",
+      "motion": [
+        {
+          "target": "bubu",
+          "type": "body",
+          "what": "بوبو تفرد جناحها وتشاور",
+          "frames": [
+            0,
+            60
+          ],
+          "keys": 3
+        },
+        {
+          "target": "bubu",
+          "type": "prop",
+          "what": "نجمة صغيرة تلمع بنبض",
+          "frames": [
+            15,
+            60
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "ثبات مع تنفّس خفيف",
+          "frames": [
+            0,
+            60
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s1v1",
+          "speaker": "bubu",
+          "text": "نجمتي!",
+          "emotion": "excited",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            6,
+            57
+          ],
+          "text": "نجمتي!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 2,
+          "cue": "boing",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "ضوء قمر أزرق دافي ونجمة صفراء ناعمة",
+      "visual_prompt": "Pixar-style 3D animated frame. سما زرقا غامقة. بوبو بتفرد جناحها وتشاور على نجمة صغيرة. Warm cinematic key light (ضوء قمر أزرق دافي ونجمة صفراء ناعمة), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#FFD166', '#9D8DF1', '#FF8FA3', '#7BDFF2']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "hook": true,
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s2",
+      "frames": [
+        60,
+        165
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "بوبو تبص حواليها وتشوف سما تانية مليانة نجوم.",
+      "motion": [
+        {
+          "target": "bubu",
+          "type": "body",
+          "what": "بوبو تلف راسها وتتفاجأ",
+          "frames": [
+            60,
+            165
+          ],
+          "keys": 3
+        },
+        {
+          "target": "bubu",
+          "type": "face",
+          "what": "عيونها تتسع وتلمع",
+          "frames": [
+            86,
+            165
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            60,
+            165
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s2v1",
+          "speaker": "bubu",
+          "text": "أنا عايزاهم كلهم!",
+          "emotion": "playful",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            66,
+            162
+          ],
+          "text": "عايزاهم كلهم!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 62,
+          "cue": "twinkle",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "ضوء قمر أزرق دافي ونجمة صفراء ناعمة",
+      "visual_prompt": "Pixar-style 3D animated frame. بوبو تبص حواليها وتشوف سما تانية مليانة نجوم. Warm cinematic key light (ضوء قمر أزرق دافي ونجمة صفراء ناعمة), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#FFD166', '#9D8DF1', '#FF8FA3', '#7BDFF2']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s3",
+      "frames": [
+        165,
+        270
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "بوبو تتمنى والسما كلها تنوّر. الأصحاب يمسكوا عينيهم.",
+      "motion": [
+        {
+          "target": "bubu",
+          "type": "fx",
+          "what": "النجوم كلها تنوّر تدريجياً بدون وميض",
+          "frames": [
+            165,
+            270
+          ],
+          "keys": 3
+        },
+        {
+          "target": "bubu",
+          "type": "body",
+          "what": "بوبو تمد جناحها وتتمنى",
+          "frames": [
+            191,
+            270
+          ],
+          "keys": 3
+        },
+        {
+          "target": "bubu",
+          "type": "body",
+          "what": "الأصحاب يغطوا عيونهم",
+          "frames": [
+            191,
+            270
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            165,
+            270
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s3v1",
+          "speaker": "bubu",
+          "text": "وااو!",
+          "emotion": "surprised",
+          "energy": 5
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            171,
+            267
+          ],
+          "text": "وااو!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 167,
+          "cue": "sparkle-swell",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "ضوء قمر أزرق دافي ونجمة صفراء ناعمة",
+      "visual_prompt": "Pixar-style 3D animated frame. بوبو تتمنى والسما كلها تنوّر. الأصحاب يمسكوا عينيهم. Warm cinematic key light (ضوء قمر أزرق دافي ونجمة صفراء ناعمة), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#FFD166', '#9D8DF1', '#FF8FA3', '#7BDFF2']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s4",
+      "frames": [
+        270,
+        375
+      ],
+      "why": "منعطف عاطفي",
+      "on_screen": "توتي ما يقدرش ينام ويفرك عينه. بوبو تحس بالذنب.",
+      "motion": [
+        {
+          "target": "bubu",
+          "type": "body",
+          "what": "توتي يتقلب في سريره ويفرك عينه",
+          "frames": [
+            270,
+            375
+          ],
+          "keys": 3
+        },
+        {
+          "target": "bubu",
+          "type": "face",
+          "what": "بوبو تبص له وتتوتر بلطف",
+          "frames": [
+            296,
+            375
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            270,
+            375
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s4v1",
+          "speaker": "tuti",
+          "text": "مش قادر أنام...",
+          "emotion": "worried-soft",
+          "energy": 2
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            276,
+            372
+          ],
+          "text": "مش قادر أنام"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 272,
+          "cue": "blanket-rustle",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "ضوء قمر أزرق دافي ونجمة صفراء ناعمة",
+      "visual_prompt": "Pixar-style 3D animated frame. توتي ما يقدرش ينام ويفرك عينه. بوبو تحس بالذنب. Warm cinematic key light (ضوء قمر أزرق دافي ونجمة صفراء ناعمة), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#FFD166', '#9D8DF1', '#FF8FA3', '#7BDFF2']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "turn": true,
+      "consequence": "الليل نور زيادة، وتوتي مش قادر ينام. بوبو بتشوف النتيجة على وش صاحبها التعبان.",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s5",
+      "frames": [
+        375,
+        480
+      ],
+      "why": "سؤال وسكتة",
+      "on_screen": "بوبو تبص للكاميرا والسما مضيّة جداً.",
+      "motion": [
+        {
+          "target": "bubu",
+          "type": "face",
+          "what": "بوبو تبص للكاميرا وتفكر",
+          "frames": [
+            375,
+            480
+          ],
+          "keys": 3
+        },
+        {
+          "target": "bubu",
+          "type": "idle",
+          "what": "تنفّس هادي وريشها ينتفخ بخفة",
+          "frames": [
+            375,
+            480
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            375,
+            480
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s5v1",
+          "speaker": "bubu",
+          "text": "أعمل إيه؟",
+          "emotion": "curious",
+          "energy": 3
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            381,
+            477
+          ],
+          "text": "أعمل إيه؟"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 377,
+          "cue": "bed-duck",
+          "gain": 0.5
+        },
+        {
+          "frame": 395,
+          "cue": "bed-duck",
+          "gain": 0.1
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "ضوء قمر أزرق دافي ونجمة صفراء ناعمة",
+      "visual_prompt": "Pixar-style 3D animated frame. بوبو تبص للكاميرا والسما مضيّة جداً. Warm cinematic key light (ضوء قمر أزرق دافي ونجمة صفراء ناعمة), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#FFD166', '#9D8DF1', '#FF8FA3', '#7BDFF2']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "participation": {
+        "question": "أعمل إيه؟",
+        "silence_s": 1.5
+      },
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s6",
+      "frames": [
+        480,
+        585
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "بوبو تطفّي النجوم واحدة واحدة وترجّع نجمتها.",
+      "motion": [
+        {
+          "target": "bubu",
+          "type": "body",
+          "what": "بوبو تمسح بجناحها والنجوم تنطفي بالتدريج",
+          "frames": [
+            480,
+            585
+          ],
+          "keys": 3
+        },
+        {
+          "target": "bubu",
+          "type": "prop",
+          "what": "النجمة الصغيرة ترجع تلمع",
+          "frames": [
+            506,
+            585
+          ],
+          "keys": 3
+        },
+        {
+          "target": "bubu",
+          "type": "face",
+          "what": "بوبو تبتسم",
+          "frames": [
+            506,
+            585
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            480,
+            585
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s6v1",
+          "speaker": "bubu",
+          "text": "نجمة واحدة تكفي.",
+          "emotion": "gentle",
+          "energy": 2
+        },
+        {
+          "id": "s6v2",
+          "speaker": "tuti",
+          "text": "نجمة واحدة تكفي.",
+          "emotion": "warm",
+          "energy": 2
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            486,
+            582
+          ],
+          "text": "نجمة واحدة تكفي"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 482,
+          "cue": "star-off",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "ضوء قمر أزرق دافي ونجمة صفراء ناعمة",
+      "visual_prompt": "Pixar-style 3D animated frame. بوبو تطفّي النجوم واحدة واحدة وترجّع نجمتها. Warm cinematic key light (ضوء قمر أزرق دافي ونجمة صفراء ناعمة), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#FFD166', '#9D8DF1', '#FF8FA3', '#7BDFF2']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "refrain": "نجمة واحدة تكفي",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s7",
+      "frames": [
+        585,
+        690
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "الليل هادي. بوبو تشكر نجمتها وتغطي توتي.",
+      "motion": [
+        {
+          "target": "bubu",
+          "type": "body",
+          "what": "بوبو تغطي توتي ببطانية",
+          "frames": [
+            585,
+            690
+          ],
+          "keys": 3
+        },
+        {
+          "target": "bubu",
+          "type": "face",
+          "what": "توتي يبتسم وهو شبه نايم",
+          "frames": [
+            611,
+            690
+          ],
+          "keys": 3
+        },
+        {
+          "target": "bubu",
+          "type": "prop",
+          "what": "النجمة الصغيرة تنبض بهدوء",
+          "frames": [
+            611,
+            690
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            585,
+            690
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s7v1",
+          "speaker": "bubu",
+          "text": "شكراً يا نجمتي.",
+          "emotion": "warm",
+          "energy": 3
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            591,
+            687
+          ],
+          "text": "شكراً يا نجمتي"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 587,
+          "cue": "soft-chime",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "ضوء قمر أزرق دافي ونجمة صفراء ناعمة",
+      "visual_prompt": "Pixar-style 3D animated frame. الليل هادي. بوبو تشكر نجمتها وتغطي توتي. Warm cinematic key light (ضوء قمر أزرق دافي ونجمة صفراء ناعمة), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#FFD166', '#9D8DF1', '#FF8FA3', '#7BDFF2']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s8",
+      "frames": [
+        690,
+        765
+      ],
+      "why": "هبوط هادي",
+      "on_screen": "الكل نايم. النجمة الصغيرة بتنور على الغابة.",
+      "motion": [
+        {
+          "target": "bubu",
+          "type": "body",
+          "what": "بوبو تغمض عينيها وتنام",
+          "frames": [
+            690,
+            765
+          ],
+          "keys": 3
+        },
+        {
+          "target": "bubu",
+          "type": "fx",
+          "what": "نجمة تنبض بهدوء على الغابة",
+          "frames": [
+            708,
+            765
+          ],
+          "keys": 3
+        },
+        {
+          "target": "bubu",
+          "type": "face",
+          "what": "وشوش الأصحاب مريحة",
+          "frames": [
+            708,
+            765
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "ثبات مع تنفّس خفيف",
+          "frames": [
+            690,
+            765
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s8v1",
+          "speaker": "bubu",
+          "text": "نجمة... واحدة... تكفي...",
+          "emotion": "sleepy",
+          "energy": 1
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            696,
+            762
+          ],
+          "text": "نجمة واحدة تكفي"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 692,
+          "cue": "lullaby-chime",
+          "gain": 0.25
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "ضوء قمر أزرق دافي ونجمة صفراء ناعمة",
+      "visual_prompt": "Pixar-style 3D animated frame. الكل نايم. النجمة الصغيرة بتنور على الغابة. Warm cinematic key light (ضوء قمر أزرق دافي ونجمة صفراء ناعمة), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#FFD166', '#9D8DF1', '#FF8FA3', '#7BDFF2']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "refrain": "نجمة واحدة تكفي",
+      "calm_close": true,
+      "flashes_per_second": 0
+    }
+  ]
+}

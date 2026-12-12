@@ -1,0 +1,16 @@
+{"canvas":[1280,720],"horizon":0.64,
+ "light":{"key":"upper-left warm","angle_deg":135},
+ "camera":{"focal_mm":35,"height_m":0.5,"tilt_deg":0},
+ "set":[
+  {"id":"hill","type":"ellipse","cx":0.5,"cy":1.05,"rx":0.85,"ry":0.42,"z":0.75,"color":"#9BD18B"},
+  {"id":"far-trees","type":"ellipse","cx":0.2,"cy":0.62,"rx":0.18,"ry":0.12,"z":0.95,"color":"#6BB36B"},
+  {"id":"bud","type":"ellipse","cx":0.66,"cy":0.58,"rx":0.05,"ry":0.09,"z":0.5,"color":"#F4B6C2"}],
+ "characters":[
+  {"id":"nono","z":0.35,"head_r":0.075,"color":"#C9A27A",
+   "joints":{"head":[0.40,0.36],"neck":[0.41,0.46],"hip":[0.43,0.64],
+    "l_elbow":[0.35,0.52],"l_hand":[0.33,0.60],"r_elbow":[0.50,0.50],"r_hand":[0.60,0.56],
+    "l_knee":[0.39,0.76],"l_foot":[0.36,0.88],"r_knee":[0.48,0.76],"r_foot":[0.51,0.88]}},
+  {"id":"tota","z":0.55,"head_r":0.06,"color":"#7DB07D",
+   "joints":{"head":[0.80,0.52],"neck":[0.78,0.58],"hip":[0.72,0.70],
+    "l_elbow":[0.76,0.68],"l_hand":[0.78,0.76],"r_elbow":[0.70,0.70],"r_hand":[0.68,0.78],
+    "l_knee":[0.76,0.78],"l_foot":[0.77,0.86],"r_knee":[0.68,0.78],"r_foot":[0.66,0.86]}}]}

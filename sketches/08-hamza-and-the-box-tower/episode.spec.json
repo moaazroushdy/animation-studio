@@ -1,0 +1,816 @@
+{
+  "film": "ep08_hamza-and-the-box-tower",
+  "title_ar": "حمزة وبرج العلب",
+  "age_band": "6-10",
+  "age_note": "٦ لـ ١٠",
+  "fps": 30,
+  "canvas": [
+    1920,
+    1080
+  ],
+  "look": {
+    "style": "Pixar-like target (إخراج مستهدف، مش 3D حقيقي: شوف README)",
+    "lighting": "ضوء ورشة ذهبي من الشباك؛ إضاءة مفتاح دافية، فيل ناعم",
+    "depth_of_field": "shallow",
+    "shape_language": "أشكال مدوّرة جذابة، عيون كبيرة معبّرة، سيلويت واضح",
+    "palette": {
+      "background": "#FDEBD3",
+      "character_main": "#2F2A4A",
+      "accents": [
+        "#E9724C",
+        "#F2C14E",
+        "#5FA8D3",
+        "#6DA34D"
+      ]
+    }
+  },
+  "characters": [
+    {
+      "id": "hamza",
+      "name": "حمزة",
+      "desc": "ولد أسد صغير بعرف ذهبي وكلام كتير",
+      "voice": {
+        "pitch_st": 2,
+        "rate_wpm": 130,
+        "timbre": "ولد نشيط"
+      }
+    },
+    {
+      "id": "laila",
+      "name": "ليلى",
+      "desc": "فهدة صغيرة ذكية ومرنة",
+      "voice": {
+        "pitch_st": 5,
+        "rate_wpm": 110,
+        "timbre": "بنت مرحة"
+      }
+    },
+    {
+      "id": "yassin",
+      "name": "ياسين",
+      "desc": "وشق صغير هادي وخجول",
+      "voice": {
+        "pitch_st": -1,
+        "rate_wpm": 100,
+        "timbre": "ولد/بنت أكبر هادي"
+      }
+    }
+  ],
+  "voice_cast": [
+    {
+      "id": "hamza",
+      "role": "character",
+      "pitch_st": 2,
+      "rate_wpm": 130,
+      "timbre": "ولد نشيط"
+    },
+    {
+      "id": "laila",
+      "role": "character",
+      "pitch_st": 5,
+      "rate_wpm": 110,
+      "timbre": "بنت مرحة"
+    },
+    {
+      "id": "yassin",
+      "role": "character",
+      "pitch_st": -1,
+      "rate_wpm": 100,
+      "timbre": "ولد/بنت أكبر هادي"
+    }
+  ],
+  "story": {
+    "one_line": "حمزة: عايز يبني أعلى برج، بس كبرياء. الحل: طلب مساعدة ليلى وياسين وبنوا أطول برج.",
+    "spine": {
+      "once": "حمزة بيحب يبني من علب كرتون",
+      "every_day": "بيبني أبراج",
+      "one_day": "بنى برج عالي وقال أنا أحسن واحد",
+      "b1": "رفض مساعدة ليلى فاتهز البرج وانهار",
+      "b2": "ياسين كان مختبي وقال ماببنيش حاجة",
+      "until": "طلب مساعدة ليلى وياسين وبنوا أطول برج"
+    },
+    "want": "يبني أعلى برج",
+    "flaw": "كبرياء",
+    "stakes": "لو فضل متباهي هيقع برجه، ولو قلل من نفسه هيفضل بره",
+    "virtue": {
+      "name": "التواضع",
+      "mean": "يعرف حقيقة قوته ويطلب المساعدة",
+      "excess": "تباهي: 'أنا أحسن واحد'",
+      "deficiency": "تقليل من النفس: 'أنا ماببعرفش حاجة'"
+    },
+    "moral_shown": {
+      "shot": "s4",
+      "how": "البرج ماينهارش لما يتباهى بس، لكنه ماينهارش لما يطلب مساعدة. وياسين اللي قال 'أنا مش شاطر' ماضافش حاجة."
+    },
+    "emotional_turn_shot": "s4",
+    "calm_landing_shot": "s8",
+    "hook_shot": "s1"
+  },
+  "verses": [],
+  "credits": [],
+  "shots": [
+    {
+      "id": "s1",
+      "frames": [
+        0,
+        60
+      ],
+      "why": "خطاف",
+      "on_screen": "ورشة كراتين. حمزة يتسلق برج ويحط آخر علبة.",
+      "motion": [
+        {
+          "target": "hamza",
+          "type": "body",
+          "what": "حمزة يتسلق البرج ويحط علبة فوقيه",
+          "frames": [
+            0,
+            60
+          ],
+          "keys": 3
+        },
+        {
+          "target": "hamza",
+          "type": "prop",
+          "what": "العلب تتصف وتهتز بخفة",
+          "frames": [
+            15,
+            60
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "ثبات مع تنفّس خفيف",
+          "frames": [
+            0,
+            60
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s1v1",
+          "speaker": "hamza",
+          "text": "أنا الأحسن!",
+          "emotion": "excited",
+          "energy": 5
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            6,
+            57
+          ],
+          "text": "أنا الأحسن!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 2,
+          "cue": "boing",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "ضوء ورشة ذهبي من الشباك",
+      "visual_prompt": "Pixar-style 3D animated frame. ورشة كراتين. حمزة يتسلق برج ويحط آخر علبة. Warm cinematic key light (ضوء ورشة ذهبي من الشباك), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E9724C', '#F2C14E', '#5FA8D3', '#6DA34D']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "hook": true,
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s2",
+      "frames": [
+        60,
+        180
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "حمزة يتفاخر قدام ليلى. ليلى تعرض مساعدة.",
+      "motion": [
+        {
+          "target": "hamza",
+          "type": "body",
+          "what": "حمزة يفتح إيده ويعرض البرج",
+          "frames": [
+            60,
+            180
+          ],
+          "keys": 3
+        },
+        {
+          "target": "hamza",
+          "type": "body",
+          "what": "ليلى تقرّب وتشاور على الأساس",
+          "frames": [
+            90,
+            180
+          ],
+          "keys": 3
+        },
+        {
+          "target": "hamza",
+          "type": "face",
+          "what": "حمزة يرفع راسه بتكبر",
+          "frames": [
+            90,
+            180
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            60,
+            180
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s2v1",
+          "speaker": "laila",
+          "text": "الأساس ضعيف.",
+          "emotion": "curious",
+          "energy": 3
+        },
+        {
+          "id": "s2v2",
+          "speaker": "hamza",
+          "text": "ماحتاجش مساعدة!",
+          "emotion": "playful",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            66,
+            177
+          ],
+          "text": "ماحتاجش مساعدة"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 62,
+          "cue": "box-thud",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "ضوء ورشة ذهبي من الشباك",
+      "visual_prompt": "Pixar-style 3D animated frame. حمزة يتفاخر قدام ليلى. ليلى تعرض مساعدة. Warm cinematic key light (ضوء ورشة ذهبي من الشباك), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E9724C', '#F2C14E', '#5FA8D3', '#6DA34D']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s3",
+      "frames": [
+        180,
+        300
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "البرج بيتهز ويتمايل ويقع بنعومة. العلب بتتنطط.",
+      "motion": [
+        {
+          "target": "hamza",
+          "type": "prop",
+          "what": "البرج يتهز ويميل ويقع",
+          "frames": [
+            180,
+            300
+          ],
+          "keys": 3
+        },
+        {
+          "target": "hamza",
+          "type": "body",
+          "what": "حمزة يحاول يمسكه ويقع",
+          "frames": [
+            210,
+            300
+          ],
+          "keys": 3
+        },
+        {
+          "target": "hamza",
+          "type": "fx",
+          "what": "علب كرتون ترتد بخفة",
+          "frames": [
+            210,
+            300
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            180,
+            300
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s3v1",
+          "speaker": "hamza",
+          "text": "لااا!",
+          "emotion": "surprised",
+          "energy": 5
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            186,
+            297
+          ],
+          "text": "لااا!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 182,
+          "cue": "boxes-fall",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "ضوء ورشة ذهبي من الشباك",
+      "visual_prompt": "Pixar-style 3D animated frame. البرج بيتهز ويتمايل ويقع بنعومة. العلب بتتنطط. Warm cinematic key light (ضوء ورشة ذهبي من الشباك), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E9724C', '#F2C14E', '#5FA8D3', '#6DA34D']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s4",
+      "frames": [
+        300,
+        420
+      ],
+      "why": "منعطف عاطفي",
+      "on_screen": "حمزة وسط العلب المتبعثرة. ياسين يطلع من ورا مخبي.",
+      "motion": [
+        {
+          "target": "hamza",
+          "type": "face",
+          "what": "حمزة حزين ومكسور الخاطر",
+          "frames": [
+            300,
+            420
+          ],
+          "keys": 3
+        },
+        {
+          "target": "hamza",
+          "type": "body",
+          "what": "ياسين يمشي بخطوات خجولة ويتراجع",
+          "frames": [
+            330,
+            420
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            300,
+            420
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s4v1",
+          "speaker": "yassin",
+          "text": "أنا مابعرفش أبني.",
+          "emotion": "worried-soft",
+          "energy": 2
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            306,
+            417
+          ],
+          "text": "مابعرفش"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 302,
+          "cue": "wind-soft",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "ضوء ورشة ذهبي من الشباك",
+      "visual_prompt": "Pixar-style 3D animated frame. حمزة وسط العلب المتبعثرة. ياسين يطلع من ورا مخبي. Warm cinematic key light (ضوء ورشة ذهبي من الشباك), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E9724C', '#F2C14E', '#5FA8D3', '#6DA34D']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "turn": true,
+      "consequence": "البرج وقع لأن حمزة رفض الدعم. ياسين بيرفض يحاول أصلاً. التواضع الصح مش ظاهر لسه.",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s5",
+      "frames": [
+        420,
+        540
+      ],
+      "why": "سؤال وسكتة",
+      "on_screen": "حمزة بيبص للكاميرا والعلب حواليه.",
+      "motion": [
+        {
+          "target": "hamza",
+          "type": "face",
+          "what": "حمزة يبص للكاميرا ويفكر",
+          "frames": [
+            420,
+            540
+          ],
+          "keys": 3
+        },
+        {
+          "target": "hamza",
+          "type": "idle",
+          "what": "تنفّس بطيء والعلب تهتز بخفة",
+          "frames": [
+            420,
+            540
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            420,
+            540
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s5v1",
+          "speaker": "hamza",
+          "text": "ممكن أبني مع حد؟",
+          "emotion": "curious",
+          "energy": 3
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            426,
+            537
+          ],
+          "text": "أبني مع حد؟"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 422,
+          "cue": "bed-duck",
+          "gain": 0.5
+        },
+        {
+          "frame": 440,
+          "cue": "bed-duck",
+          "gain": 0.1
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "ضوء ورشة ذهبي من الشباك",
+      "visual_prompt": "Pixar-style 3D animated frame. حمزة بيبص للكاميرا والعلب حواليه. Warm cinematic key light (ضوء ورشة ذهبي من الشباك), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E9724C', '#F2C14E', '#5FA8D3', '#6DA34D']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "participation": {
+        "question": "ممكن أبني مع حد؟",
+        "silence_s": 1.5
+      },
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s6",
+      "frames": [
+        540,
+        660
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "حمزة يطلب مساعدة ليلى وياسين يتقدم يمسك علبة.",
+      "motion": [
+        {
+          "target": "hamza",
+          "type": "body",
+          "what": "حمزة يمد إيده لليلى",
+          "frames": [
+            540,
+            660
+          ],
+          "keys": 3
+        },
+        {
+          "target": "hamza",
+          "type": "body",
+          "what": "ياسين يتقدم ويمسك علبة بإيدين مرتعشة",
+          "frames": [
+            570,
+            660
+          ],
+          "keys": 3
+        },
+        {
+          "target": "hamza",
+          "type": "face",
+          "what": "ليلى تبتسم",
+          "frames": [
+            570,
+            660
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            540,
+            660
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s6v1",
+          "speaker": "hamza",
+          "text": "نبني سوا؟",
+          "emotion": "warm",
+          "energy": 3
+        },
+        {
+          "id": "s6v2",
+          "speaker": "laila",
+          "text": "نبني سوا!",
+          "emotion": "cheer",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            546,
+            657
+          ],
+          "text": "نبني سوا"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 542,
+          "cue": "soft-click",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "ضوء ورشة ذهبي من الشباك",
+      "visual_prompt": "Pixar-style 3D animated frame. حمزة يطلب مساعدة ليلى وياسين يتقدم يمسك علبة. Warm cinematic key light (ضوء ورشة ذهبي من الشباك), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E9724C', '#F2C14E', '#5FA8D3', '#6DA34D']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "refrain": "نبني سوا",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s7",
+      "frames": [
+        660,
+        780
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "التلاتة يصفوا العلب بالدور. البرج أطول وأثبت.",
+      "motion": [
+        {
+          "target": "hamza",
+          "type": "body",
+          "what": "الأصحاب يتناوبوا في رص العلب",
+          "frames": [
+            660,
+            780
+          ],
+          "keys": 3
+        },
+        {
+          "target": "hamza",
+          "type": "prop",
+          "what": "البرج يعلى ويتوازن",
+          "frames": [
+            690,
+            780
+          ],
+          "keys": 3
+        },
+        {
+          "target": "hamza",
+          "type": "fx",
+          "what": "شمس تدخل من الشباك",
+          "frames": [
+            690,
+            780
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            660,
+            780
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s7v1",
+          "speaker": "yassin",
+          "text": "نبني سوا!",
+          "emotion": "excited",
+          "energy": 4
+        },
+        {
+          "id": "s7v2",
+          "speaker": "hamza",
+          "text": "نبني سوا!",
+          "emotion": "excited",
+          "energy": 5
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            666,
+            777
+          ],
+          "text": "نبني سوا"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 662,
+          "cue": "build-clack",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "ضوء ورشة ذهبي من الشباك",
+      "visual_prompt": "Pixar-style 3D animated frame. التلاتة يصفوا العلب بالدور. البرج أطول وأثبت. Warm cinematic key light (ضوء ورشة ذهبي من الشباك), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E9724C', '#F2C14E', '#5FA8D3', '#6DA34D']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "refrain": "نبني سوا",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s8",
+      "frames": [
+        780,
+        870
+      ],
+      "why": "هبوط هادي",
+      "on_screen": "المغرب. التلاتة قاعدين قدام البرج.",
+      "motion": [
+        {
+          "target": "hamza",
+          "type": "body",
+          "what": "الأصحاب يقعدوا ويتسندوا على بعض",
+          "frames": [
+            780,
+            870
+          ],
+          "keys": 3
+        },
+        {
+          "target": "hamza",
+          "type": "face",
+          "what": "عيونهم تلمع بالفخر الهادي",
+          "frames": [
+            802,
+            870
+          ],
+          "keys": 3
+        },
+        {
+          "target": "hamza",
+          "type": "fx",
+          "what": "ضوء ذهبي ناعم",
+          "frames": [
+            802,
+            870
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "ثبات مع تنفّس خفيف",
+          "frames": [
+            780,
+            870
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s8v1",
+          "speaker": "hamza",
+          "text": "نبني... سوا...",
+          "emotion": "sleepy",
+          "energy": 1
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            786,
+            867
+          ],
+          "text": "نبني سوا"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 782,
+          "cue": "soft-chime",
+          "gain": 0.25
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "ضوء ورشة ذهبي من الشباك",
+      "visual_prompt": "Pixar-style 3D animated frame. المغرب. التلاتة قاعدين قدام البرج. Warm cinematic key light (ضوء ورشة ذهبي من الشباك), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E9724C', '#F2C14E', '#5FA8D3', '#6DA34D']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "refrain": "نبني سوا",
+      "calm_close": true,
+      "flashes_per_second": 0
+    }
+  ]
+}

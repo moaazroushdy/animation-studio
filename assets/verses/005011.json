@@ -1,0 +1,28 @@
+{
+  "ref": "5:11",
+  "surah": 5,
+  "ayah": 11,
+  "global_ayah_number": 680,
+  "surah_name_en": "Al-Maaida",
+  "text": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ ٱذْكُرُوا۟ نِعْمَتَ ٱللَّهِ عَلَيْكُمْ إِذْ هَمَّ قَوْمٌ أَن يَبْسُطُوٓا۟ إِلَيْكُمْ أَيْدِيَهُمْ فَكَفَّ أَيْدِيَهُمْ عَنكُمْ ۖ وَٱتَّقُوا۟ ٱللَّهَ ۚ وَعَلَى ٱللَّهِ فَلْيَتَوَكَّلِ ٱلْمُؤْمِنُونَ",
+  "text_edition": "quran-uthmani",
+  "audio_edition": "ar.alafasy",
+  "reciter_ar": "مشاري بن راشد العفاسي",
+  "reciter_en": "Mishary Rashid Alafasy",
+  "credit_ar": "تلاوة الشيخ مشاري بن راشد العفاسي",
+  "credit_en": "Recitation: Sheikh Mishary Rashid Alafasy",
+  "file": "005011.mp3",
+  "duration_s": 33.422,
+  "sha256": "31821a33a3ee9df4f67435ff8bd01b78b70768634e9e36e3348cb375991f8d70",
+  "md5": "fa5dbfd862c602a2caf20b51616bb9f8",
+  "md5_matches_everyayah_list": true,
+  "sources": {
+    "api": "https://api.alquran.cloud/v1/ayah/5:11/ar.alafasy",
+    "cdn": "https://cdn.islamic.network/quran/audio/128/ar.alafasy/680.mp3",
+    "everyayah": "https://everyayah.com/data/Alafasy_128kbps/005011.mp3",
+    "checksum_list": "https://everyayah.com/data/Alafasy_128kbps/000_checksum.md5"
+  },
+  "cdn_duration_s": 33.422,
+  "fetched_at": "2026-12-12T18:51:09+00:00",
+  "terms": "https://alquran.cloud/terms-and-conditions"
+}

@@ -1,0 +1,781 @@
+{
+  "film": "ep01_nono-and-the-turtle",
+  "title_ar": "نونو والوردة اللي بتفتح",
+  "age_band": "3-6",
+  "age_note": "يصلح لحد ١٠ كحكاية قصيرة قبل النوم",
+  "fps": 30,
+  "canvas": [
+    1920,
+    1080
+  ],
+  "look": {
+    "style": "Pixar-like target (إخراج مستهدف، مش 3D حقيقي: شوف README)",
+    "lighting": "شروق ذهبي ناعم من الشمال؛ إضاءة مفتاح دافية، فيل ناعم",
+    "depth_of_field": "shallow",
+    "shape_language": "أشكال مدوّرة جذابة، عيون كبيرة معبّرة، سيلويت واضح",
+    "palette": {
+      "background": "#FCE9C9",
+      "character_main": "#5B3A29",
+      "accents": [
+        "#F4B6C2",
+        "#FF8FA3",
+        "#8FD694",
+        "#FFD166"
+      ]
+    }
+  },
+  "characters": [
+    {
+      "id": "nono",
+      "name": "نونو",
+      "desc": "أرنب صغير، ودن كبيرة وبطن فاتح، فضول وحماس",
+      "voice": {
+        "pitch_st": 7,
+        "rate_wpm": 120,
+        "timbre": "طفل مرح"
+      }
+    },
+    {
+      "id": "tota",
+      "name": "توتة",
+      "desc": "سلحفاة كبيرة هادية، عيون واسعة وصدفة بلونها أخضر دافي",
+      "voice": {
+        "pitch_st": -4,
+        "rate_wpm": 80,
+        "timbre": "جدّة دافية"
+      }
+    }
+  ],
+  "voice_cast": [
+    {
+      "id": "nono",
+      "role": "character",
+      "pitch_st": 7,
+      "rate_wpm": 120,
+      "timbre": "طفل مرح"
+    },
+    {
+      "id": "tota",
+      "role": "character",
+      "pitch_st": -4,
+      "rate_wpm": 80,
+      "timbre": "جدّة دافية"
+    }
+  ],
+  "story": {
+    "one_line": "نونو: عايز يشوف الوردة وهي بتفتح دلوقتي، بس مستعجل. الحل: رواها واستنى مع توتة فاتفتحت مع الشروق.",
+    "spine": {
+      "once": "نونو أرنب صغير بيحب الورد",
+      "every_day": "بيجري يشوف وردة التلة",
+      "one_day": "لقى الوردة لسه مقفولة وهو مستعجل",
+      "b1": "شدّها فاتقفلت أكتر",
+      "b2": "زعل وحس بالذنب",
+      "until": "رواها واستنى مع توتة فاتفتحت مع الشروق"
+    },
+    "want": "يشوف الوردة وهي بتفتح دلوقتي",
+    "flaw": "مستعجل",
+    "stakes": "لو شدّ الوردة هتدبل ومش هيشوفها خالص",
+    "virtue": {
+      "name": "الصبر",
+      "mean": "ينتظر وهو بيعمل حاجة تساعد",
+      "excess": "استعجال وتهوّر: يشد الوردة بإيده",
+      "deficiency": "تواني واستسلام: يقعد يتحسّر ومايعملش حاجة"
+    },
+    "moral_shown": {
+      "shot": "s4",
+      "how": "الوردة نفسها بتتقفل لما يشدّها وبتفتح لما يرويها ويستنى. الطفل يحس بالفرق من غير ما حد يقوله."
+    },
+    "emotional_turn_shot": "s4",
+    "calm_landing_shot": "s8",
+    "hook_shot": "s1"
+  },
+  "verses": [],
+  "credits": [],
+  "shots": [
+    {
+      "id": "s1",
+      "frames": [
+        0,
+        60
+      ],
+      "why": "خطاف",
+      "on_screen": "تلة خضرا في الصبح. وردة مقفولة بتلمع. نونو بينط في الكادر.",
+      "motion": [
+        {
+          "target": "nono",
+          "type": "body",
+          "what": "نونو ينط من برا الكادر لنص التلة، توقّع ثم قفزة، ودانه ترتد",
+          "frames": [
+            0,
+            60
+          ],
+          "keys": 3
+        },
+        {
+          "target": "nono",
+          "type": "prop",
+          "what": "الوردة تنبض بضوء خفيف",
+          "frames": [
+            15,
+            60
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "ثبات مع تنفّس خفيف",
+          "frames": [
+            0,
+            60
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s1v1",
+          "speaker": "nono",
+          "text": "يلا يا وردة!",
+          "emotion": "excited",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            6,
+            57
+          ],
+          "text": "يلا يا وردة!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 2,
+          "cue": "boing",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "شروق ذهبي ناعم من الشمال",
+      "visual_prompt": "Pixar-style 3D animated frame. تلة خضرا في الصبح. وردة مقفولة بتلمع. نونو بينط في الكادر. Warm cinematic key light (شروق ذهبي ناعم من الشمال), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#F4B6C2', '#FF8FA3', '#8FD694', '#FFD166']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "hook": true,
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s2",
+      "frames": [
+        60,
+        165
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "نونو قدام الوردة، رجله بتخبط في الأرض.",
+      "motion": [
+        {
+          "target": "nono",
+          "type": "body",
+          "what": "نونو يتمايل ويخبط رجله بإيقاع مستعجل",
+          "frames": [
+            60,
+            165
+          ],
+          "keys": 3
+        },
+        {
+          "target": "nono",
+          "type": "face",
+          "what": "حواجبه تنزل وخدوده تنفخ",
+          "frames": [
+            86,
+            165
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            60,
+            165
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s2v1",
+          "speaker": "nono",
+          "text": "لسه مقفولة!",
+          "emotion": "playful",
+          "energy": 3
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            66,
+            162
+          ],
+          "text": "لسه مقفولة!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 62,
+          "cue": "tap-tap",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "شروق ذهبي ناعم من الشمال",
+      "visual_prompt": "Pixar-style 3D animated frame. نونو قدام الوردة، رجله بتخبط في الأرض. Warm cinematic key light (شروق ذهبي ناعم من الشمال), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#F4B6C2', '#FF8FA3', '#8FD694', '#FFD166']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s3",
+      "frames": [
+        165,
+        270
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "توتة بتوصل ببطء، خطواتها تقيلة وناعمة.",
+      "motion": [
+        {
+          "target": "nono",
+          "type": "body",
+          "what": "توتة تمشي ببطء بوزن واضح، الصدفة تهتز",
+          "frames": [
+            165,
+            270
+          ],
+          "keys": 3
+        },
+        {
+          "target": "nono",
+          "type": "face",
+          "what": "نونو يلف لها بسرعة",
+          "frames": [
+            191,
+            270
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            165,
+            270
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s3v1",
+          "speaker": "tota",
+          "text": "شوية شوية يا نونو.",
+          "emotion": "gentle",
+          "energy": 2
+        },
+        {
+          "id": "s3v2",
+          "speaker": "nono",
+          "text": "بس أنا مستعجل!",
+          "emotion": "excited",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            171,
+            267
+          ],
+          "text": "شوية شوية"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 167,
+          "cue": "soft-step",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "شروق ذهبي ناعم من الشمال",
+      "visual_prompt": "Pixar-style 3D animated frame. توتة بتوصل ببطء، خطواتها تقيلة وناعمة. Warm cinematic key light (شروق ذهبي ناعم من الشمال), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#F4B6C2', '#FF8FA3', '#8FD694', '#FFD166']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "refrain": "شوية شوية",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s4",
+      "frames": [
+        270,
+        375
+      ],
+      "why": "منعطف عاطفي",
+      "on_screen": "نونو يمسك أطراف الورقة ويشدها. الوردة تميل وتتقفل.",
+      "motion": [
+        {
+          "target": "nono",
+          "type": "body",
+          "what": "نونو يشد بإيديه الاتنين، يرجع بجسمه",
+          "frames": [
+            270,
+            375
+          ],
+          "keys": 3
+        },
+        {
+          "target": "nono",
+          "type": "prop",
+          "what": "الوردة تتقفل وتميل وتدبل بلطف",
+          "frames": [
+            296,
+            375
+          ],
+          "keys": 3
+        },
+        {
+          "target": "nono",
+          "type": "face",
+          "what": "وشه يتحول من حماس لأسف",
+          "frames": [
+            296,
+            375
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            270,
+            375
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s4v1",
+          "speaker": "nono",
+          "text": "آه... الوردة زعلت.",
+          "emotion": "worried-soft",
+          "energy": 2
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            276,
+            372
+          ],
+          "text": "الوردة زعلت"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 272,
+          "cue": "soft-droop",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "شروق ذهبي ناعم من الشمال",
+      "visual_prompt": "Pixar-style 3D animated frame. نونو يمسك أطراف الورقة ويشدها. الوردة تميل وتتقفل. Warm cinematic key light (شروق ذهبي ناعم من الشمال), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#F4B6C2', '#FF8FA3', '#8FD694', '#FFD166']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "turn": true,
+      "consequence": "الوردة اتقفلت ومالت لما شدّها. النتيجة بتتشاف على الوردة نفسها مش بتتقال.",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s5",
+      "frames": [
+        375,
+        480
+      ],
+      "why": "سؤال وسكتة",
+      "on_screen": "نونو بيبص للكاميرا، الوردة ميّلة وراه، الموسيقى بتهدا.",
+      "motion": [
+        {
+          "target": "nono",
+          "type": "face",
+          "what": "نونو يرفع حاجبه ويبص للكاميرا ويستنى",
+          "frames": [
+            375,
+            480
+          ],
+          "keys": 3
+        },
+        {
+          "target": "nono",
+          "type": "idle",
+          "what": "تنفّس هادي ودانه تتحرك حركة بسيطة",
+          "frames": [
+            375,
+            480
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            375,
+            480
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s5v1",
+          "speaker": "nono",
+          "text": "نعمل إيه دلوقتي؟",
+          "emotion": "curious",
+          "energy": 3
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            381,
+            477
+          ],
+          "text": "نعمل إيه؟"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 377,
+          "cue": "bed-duck",
+          "gain": 0.5
+        },
+        {
+          "frame": 395,
+          "cue": "bed-duck",
+          "gain": 0.1
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "شروق ذهبي ناعم من الشمال",
+      "visual_prompt": "Pixar-style 3D animated frame. نونو بيبص للكاميرا، الوردة ميّلة وراه، الموسيقى بتهدا. Warm cinematic key light (شروق ذهبي ناعم من الشمال), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#F4B6C2', '#FF8FA3', '#8FD694', '#FFD166']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "participation": {
+        "question": "نعمل إيه دلوقتي؟",
+        "silence_s": 1.5
+      },
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s6",
+      "frames": [
+        480,
+        585
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "نونو وتوتة بيرووا الوردة بجردل صغير وبيغنوا مع بعض.",
+      "motion": [
+        {
+          "target": "nono",
+          "type": "body",
+          "what": "نونو يصب ماية بجردل صغير ويهز جسمه مع الإيقاع",
+          "frames": [
+            480,
+            585
+          ],
+          "keys": 3
+        },
+        {
+          "target": "nono",
+          "type": "body",
+          "what": "توتة تهز راسها مع الغنوة",
+          "frames": [
+            506,
+            585
+          ],
+          "keys": 3
+        },
+        {
+          "target": "nono",
+          "type": "prop",
+          "what": "الوردة تفتح الورقة الأولى",
+          "frames": [
+            506,
+            585
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            480,
+            585
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s6v1",
+          "speaker": "tota",
+          "text": "شوية شوية...",
+          "emotion": "warm",
+          "energy": 3
+        },
+        {
+          "id": "s6v2",
+          "speaker": "nono",
+          "text": "شوية شوية!",
+          "emotion": "cheer",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            486,
+            582
+          ],
+          "text": "شوية شوية"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 482,
+          "cue": "water-drops",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "شروق ذهبي ناعم من الشمال",
+      "visual_prompt": "Pixar-style 3D animated frame. نونو وتوتة بيرووا الوردة بجردل صغير وبيغنوا مع بعض. Warm cinematic key light (شروق ذهبي ناعم من الشمال), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#F4B6C2', '#FF8FA3', '#8FD694', '#FFD166']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "refrain": "شوية شوية",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s7",
+      "frames": [
+        585,
+        690
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "شروق ناعم، الوردة بتفتح ورقة ورقة وبتنور الكادر دافي.",
+      "motion": [
+        {
+          "target": "nono",
+          "type": "prop",
+          "what": "الوردة تفتح كل أوراقها ورقة ورقة",
+          "frames": [
+            585,
+            690
+          ],
+          "keys": 3
+        },
+        {
+          "target": "nono",
+          "type": "fx",
+          "what": "ضوء الشروق يمسح الكادر من اليمين",
+          "frames": [
+            611,
+            690
+          ],
+          "keys": 3
+        },
+        {
+          "target": "nono",
+          "type": "face",
+          "what": "عيون نونو تلمع",
+          "frames": [
+            611,
+            690
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            585,
+            690
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s7v1",
+          "speaker": "nono",
+          "text": "واااو!",
+          "emotion": "surprised",
+          "energy": 5
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            591,
+            687
+          ],
+          "text": "واااو!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 587,
+          "cue": "sparkle-open",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "شروق ذهبي ناعم من الشمال",
+      "visual_prompt": "Pixar-style 3D animated frame. شروق ناعم، الوردة بتفتح ورقة ورقة وبتنور الكادر دافي. Warm cinematic key light (شروق ذهبي ناعم من الشمال), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#F4B6C2', '#FF8FA3', '#8FD694', '#FFD166']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s8",
+      "frames": [
+        690,
+        765
+      ],
+      "why": "هبوط هادي",
+      "on_screen": "نونو وتوتة قاعدين جنب بعض قدام الوردة المفتوحة. الضوء دافي.",
+      "motion": [
+        {
+          "target": "nono",
+          "type": "body",
+          "what": "نونو يسند راسه على صدفة توتة",
+          "frames": [
+            690,
+            765
+          ],
+          "keys": 3
+        },
+        {
+          "target": "nono",
+          "type": "face",
+          "what": "عيونهم تتقفل بالتدريج",
+          "frames": [
+            708,
+            765
+          ],
+          "keys": 3
+        },
+        {
+          "target": "nono",
+          "type": "fx",
+          "what": "فراشة تحوم ببطء",
+          "frames": [
+            708,
+            765
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "ثبات مع تنفّس خفيف",
+          "frames": [
+            690,
+            765
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s8v1",
+          "speaker": "nono",
+          "text": "شوية... شوية...",
+          "emotion": "sleepy",
+          "energy": 1
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            696,
+            762
+          ],
+          "text": "شوية شوية"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 692,
+          "cue": "soft-chime",
+          "gain": 0.25
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "شروق ذهبي ناعم من الشمال",
+      "visual_prompt": "Pixar-style 3D animated frame. نونو وتوتة قاعدين جنب بعض قدام الوردة المفتوحة. الضوء دافي. Warm cinematic key light (شروق ذهبي ناعم من الشمال), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#F4B6C2', '#FF8FA3', '#8FD694', '#FFD166']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "calm_close": true,
+      "flashes_per_second": 0
+    }
+  ]
+}

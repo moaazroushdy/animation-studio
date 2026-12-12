@@ -1,0 +1,9 @@
+{
+  "_note": "قواعد تشغيل مبدئية لبوابة القصة (G1). كاشف الوعظ والتخويف بالكلمات بسيط ومجرد مساعد: بيعدّي نص بشري يراجع.",
+  "required_story_fields": ["one_line", "spine", "want", "flaw", "stakes", "virtue", "moral_shown", "emotional_turn_shot", "calm_landing_shot", "hook_shot"],
+  "spine_fields": ["once", "every_day", "one_day", "b1", "b2", "until"],
+  "virtue_fields": ["name", "mean", "excess", "deficiency"],
+  "preaching_words": ["لازم تعمل", "المفروض دايما", "الدرس هو", "العبرة", "الحكمة من", "تعلمنا إن", "تعلمنا أن", "يجب أن", "ممنوع تعمل", "ينفع تتصرف", "الأخلاق تقول"],
+  "scary_words": ["رعب", "وحش", "مخيف", "دم", "يضرب", "يصرخ", "ظلام دامس", "تهديد", "عقاب", "يموت", "مطاردة", "صراخ"],
+  "max_spoken_lines_after_turn_with_moral_words": 0
+}

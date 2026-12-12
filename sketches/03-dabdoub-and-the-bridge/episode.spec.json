@@ -1,0 +1,791 @@
+{
+  "film": "ep03_dabdoub-and-the-bridge",
+  "title_ar": "دبدوب والكوبري الخشب",
+  "age_band": "3-6",
+  "age_note": "يصلح لحد ١٠",
+  "fps": 30,
+  "canvas": [
+    1920,
+    1080
+  ],
+  "look": {
+    "style": "Pixar-like target (إخراج مستهدف، مش 3D حقيقي: شوف README)",
+    "lighting": "ضوء غابة دافي بشعاع ذهبي؛ إضاءة مفتاح دافية، فيل ناعم",
+    "depth_of_field": "shallow",
+    "shape_language": "أشكال مدوّرة جذابة، عيون كبيرة معبّرة، سيلويت واضح",
+    "palette": {
+      "background": "#FFE9C7",
+      "character_main": "#3B2A1E",
+      "accents": [
+        "#B5179E",
+        "#7DB07D",
+        "#FFB703",
+        "#8ECAE6"
+      ]
+    }
+  },
+  "characters": [
+    {
+      "id": "dabdoub",
+      "name": "دبدوب",
+      "desc": "دب صغير مدوّر بفرو بني دافي وعيون واسعة",
+      "voice": {
+        "pitch_st": 8,
+        "rate_wpm": 125,
+        "timbre": "طفل/طفلة صغيرة مرحة"
+      }
+    },
+    {
+      "id": "mama",
+      "name": "ماما دبة",
+      "desc": "دبة كبيرة حنونة بفرو أغمق وابتسامة هادية",
+      "voice": {
+        "pitch_st": -5,
+        "rate_wpm": 80,
+        "timbre": "أم دافية"
+      }
+    }
+  ],
+  "voice_cast": [
+    {
+      "id": "dabdoub",
+      "role": "character",
+      "pitch_st": 8,
+      "rate_wpm": 125,
+      "timbre": "طفل/طفلة صغيرة مرحة"
+    },
+    {
+      "id": "mama",
+      "role": "character",
+      "pitch_st": -5,
+      "rate_wpm": 80,
+      "timbre": "أم دافية"
+    }
+  ],
+  "story": {
+    "one_line": "دبدوب: عايز يوصل للتوت اللي ورا الجدول، بس يا يتهور يا يخاف. الحل: جرّب لوح لوح ومسك إيد ماما ووصل.",
+    "spine": {
+      "once": "دبدوب دب صغير بيحب التوت",
+      "every_day": "بياكل من جنب البيت",
+      "one_day": "التوت الحلو اتحط ورا الجدول",
+      "b1": "جرى وقفز على الكوبري فاتزحلق",
+      "b2": "خاف وقعد ما رضيش يجرّب",
+      "until": "جرّب لوح لوح ومسك إيد ماما ووصل"
+    },
+    "want": "يوصل للتوت اللي ورا الجدول",
+    "flaw": "يا يتهور يا يخاف",
+    "stakes": "لو فضل خايف مش هياكل، ولو اتهور هيتبلل ويقع",
+    "virtue": {
+      "name": "الشجاعة",
+      "mean": "يجرّب خطوة خطوة ويطلب سند",
+      "excess": "تهوّر: يقفز ويجري على الكوبري",
+      "deficiency": "جبن: يقعد ويرفض يجرّب"
+    },
+    "moral_shown": {
+      "shot": "s4",
+      "how": "لما يجري ويقفز بيتزحلق وبيتبلل. لما يقعد ما بيوصلش للتوت. لما يجرّب خطوة ويسند إيده في ماما بيوصل."
+    },
+    "emotional_turn_shot": "s4",
+    "calm_landing_shot": "s8",
+    "hook_shot": "s1"
+  },
+  "verses": [],
+  "credits": [],
+  "shots": [
+    {
+      "id": "s1",
+      "frames": [
+        0,
+        60
+      ],
+      "why": "خطاف",
+      "on_screen": "غابة دافية. دبدوب بيجري ناحية جدول، ريحة توت.",
+      "motion": [
+        {
+          "target": "dabdoub",
+          "type": "body",
+          "what": "دبدوب يجري على أربع بجسم مدوّر يتهز",
+          "frames": [
+            0,
+            60
+          ],
+          "keys": 3
+        },
+        {
+          "target": "dabdoub",
+          "type": "face",
+          "what": "مناخيره تتحرك بشم الريحة",
+          "frames": [
+            15,
+            60
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "ثبات مع تنفّس خفيف",
+          "frames": [
+            0,
+            60
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s1v1",
+          "speaker": "dabdoub",
+          "text": "ريحة توووت!",
+          "emotion": "excited",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            6,
+            57
+          ],
+          "text": "توت!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 2,
+          "cue": "boing",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "ضوء غابة دافي بشعاع ذهبي",
+      "visual_prompt": "Pixar-style 3D animated frame. غابة دافية. دبدوب بيجري ناحية جدول، ريحة توت. Warm cinematic key light (ضوء غابة دافي بشعاع ذهبي), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#B5179E', '#7DB07D', '#FFB703', '#8ECAE6']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "hook": true,
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s2",
+      "frames": [
+        60,
+        165
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "كوبري خشب صغير فوق جدول ضحل. دبدوب يقف عند أوله.",
+      "motion": [
+        {
+          "target": "dabdoub",
+          "type": "body",
+          "what": "دبدوب يتمايل ويتحرك في مكانه بحماس",
+          "frames": [
+            60,
+            165
+          ],
+          "keys": 3
+        },
+        {
+          "target": "dabdoub",
+          "type": "face",
+          "what": "عيونه تتّسع وهو بيبص للتوت",
+          "frames": [
+            86,
+            165
+          ],
+          "keys": 3
+        },
+        {
+          "target": "dabdoub",
+          "type": "prop",
+          "what": "الجدول يلمع ويجري ببطء",
+          "frames": [
+            86,
+            165
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            60,
+            165
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s2v1",
+          "speaker": "dabdoub",
+          "text": "هجري عليه!",
+          "emotion": "playful",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            66,
+            162
+          ],
+          "text": "هجري!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 62,
+          "cue": "water-flow",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "ضوء غابة دافي بشعاع ذهبي",
+      "visual_prompt": "Pixar-style 3D animated frame. كوبري خشب صغير فوق جدول ضحل. دبدوب يقف عند أوله. Warm cinematic key light (ضوء غابة دافي بشعاع ذهبي), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#B5179E', '#7DB07D', '#FFB703', '#8ECAE6']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s3",
+      "frames": [
+        165,
+        270
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "دبدوب يجري ويقفز على الكوبري، الألواح تتهز.",
+      "motion": [
+        {
+          "target": "dabdoub",
+          "type": "body",
+          "what": "دبدوب يجري ويقفز، توقّع قبل القفزة",
+          "frames": [
+            165,
+            270
+          ],
+          "keys": 3
+        },
+        {
+          "target": "dabdoub",
+          "type": "prop",
+          "what": "الألواح تهتز وتصدر طق طق",
+          "frames": [
+            191,
+            270
+          ],
+          "keys": 3
+        },
+        {
+          "target": "dabdoub",
+          "type": "body",
+          "what": "يتزحلق ويقع في الميّه الضحلة",
+          "frames": [
+            191,
+            270
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            165,
+            270
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s3v1",
+          "speaker": "dabdoub",
+          "text": "وااه!",
+          "emotion": "surprised",
+          "energy": 5
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            171,
+            267
+          ],
+          "text": "وااه!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 167,
+          "cue": "splash-soft",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "ضوء غابة دافي بشعاع ذهبي",
+      "visual_prompt": "Pixar-style 3D animated frame. دبدوب يجري ويقفز على الكوبري، الألواح تتهز. Warm cinematic key light (ضوء غابة دافي بشعاع ذهبي), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#B5179E', '#7DB07D', '#FFB703', '#8ECAE6']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s4",
+      "frames": [
+        270,
+        375
+      ],
+      "why": "منعطف عاطفي",
+      "on_screen": "دبدوب مبلول وقاعد في الميّه الضحلة، رذاذ بيرجع. وشه محرج.",
+      "motion": [
+        {
+          "target": "dabdoub",
+          "type": "body",
+          "what": "دبدوب ينفض فروه والرذاذ يطير",
+          "frames": [
+            270,
+            375
+          ],
+          "keys": 3
+        },
+        {
+          "target": "dabdoub",
+          "type": "face",
+          "what": "وشه يتحول من صدمة لخجل ضاحك",
+          "frames": [
+            296,
+            375
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            270,
+            375
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s4v1",
+          "speaker": "dabdoub",
+          "text": "برررد...",
+          "emotion": "worried-soft",
+          "energy": 2
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            276,
+            372
+          ],
+          "text": "برد!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 272,
+          "cue": "drip",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "ضوء غابة دافي بشعاع ذهبي",
+      "visual_prompt": "Pixar-style 3D animated frame. دبدوب مبلول وقاعد في الميّه الضحلة، رذاذ بيرجع. وشه محرج. Warm cinematic key light (ضوء غابة دافي بشعاع ذهبي), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#B5179E', '#7DB07D', '#FFB703', '#8ECAE6']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "turn": true,
+      "consequence": "دبدوب اتبلل لما جرى وقفز. الإحساس بالبرد بيتشاف على فروه المبلول.",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s5",
+      "frames": [
+        375,
+        480
+      ],
+      "why": "سؤال وسكتة",
+      "on_screen": "دبدوب بيبص للكاميرا وراه الكوبري والتوت. ماما قريبة.",
+      "motion": [
+        {
+          "target": "dabdoub",
+          "type": "face",
+          "what": "دبدوب يبص للكاميرا ويفكر",
+          "frames": [
+            375,
+            480
+          ],
+          "keys": 3
+        },
+        {
+          "target": "dabdoub",
+          "type": "idle",
+          "what": "تنفّس هادي وأذنه تتحرك",
+          "frames": [
+            375,
+            480
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            375,
+            480
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s5v1",
+          "speaker": "dabdoub",
+          "text": "هجرب إزاي؟",
+          "emotion": "curious",
+          "energy": 3
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            381,
+            477
+          ],
+          "text": "هجرب إزاي؟"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 377,
+          "cue": "bed-duck",
+          "gain": 0.5
+        },
+        {
+          "frame": 395,
+          "cue": "bed-duck",
+          "gain": 0.1
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "ضوء غابة دافي بشعاع ذهبي",
+      "visual_prompt": "Pixar-style 3D animated frame. دبدوب بيبص للكاميرا وراه الكوبري والتوت. ماما قريبة. Warm cinematic key light (ضوء غابة دافي بشعاع ذهبي), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#B5179E', '#7DB07D', '#FFB703', '#8ECAE6']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "participation": {
+        "question": "هجرب إزاي؟",
+        "silence_s": 1.5
+      },
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s6",
+      "frames": [
+        480,
+        585
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "ماما تمد إيدها، دبدوب يحط رجله على أول لوح ويستنى.",
+      "motion": [
+        {
+          "target": "dabdoub",
+          "type": "body",
+          "what": "دبدوب يحط رجله على اللوح الأول بحذر",
+          "frames": [
+            480,
+            585
+          ],
+          "keys": 3
+        },
+        {
+          "target": "dabdoub",
+          "type": "body",
+          "what": "ماما تمد إيد كبيرة جنبه",
+          "frames": [
+            506,
+            585
+          ],
+          "keys": 3
+        },
+        {
+          "target": "dabdoub",
+          "type": "prop",
+          "what": "اللوح يثبت تحت رجله",
+          "frames": [
+            506,
+            585
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            480,
+            585
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s6v1",
+          "speaker": "mama",
+          "text": "خطوة خطوة.",
+          "emotion": "gentle",
+          "energy": 2
+        },
+        {
+          "id": "s6v2",
+          "speaker": "dabdoub",
+          "text": "خطوة خطوة!",
+          "emotion": "cheer",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            486,
+            582
+          ],
+          "text": "خطوة خطوة"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 482,
+          "cue": "wood-step",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "ضوء غابة دافي بشعاع ذهبي",
+      "visual_prompt": "Pixar-style 3D animated frame. ماما تمد إيدها، دبدوب يحط رجله على أول لوح ويستنى. Warm cinematic key light (ضوء غابة دافي بشعاع ذهبي), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#B5179E', '#7DB07D', '#FFB703', '#8ECAE6']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "refrain": "خطوة خطوة",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s7",
+      "frames": [
+        585,
+        690
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "دبدوب بيعدّي لوح لوح وماما معاه. التوت بيقرب.",
+      "motion": [
+        {
+          "target": "dabdoub",
+          "type": "body",
+          "what": "دبدوب يخطو لوح لوح ويتوازن بدراعاته",
+          "frames": [
+            585,
+            690
+          ],
+          "keys": 3
+        },
+        {
+          "target": "dabdoub",
+          "type": "face",
+          "what": "ابتسامة بتكبر مع كل خطوة",
+          "frames": [
+            611,
+            690
+          ],
+          "keys": 3
+        },
+        {
+          "target": "dabdoub",
+          "type": "prop",
+          "what": "التوت يلمع أقرب",
+          "frames": [
+            611,
+            690
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            585,
+            690
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s7v1",
+          "speaker": "dabdoub",
+          "text": "خطوة... خطوة!",
+          "emotion": "excited",
+          "energy": 4
+        },
+        {
+          "id": "s7v2",
+          "speaker": "mama",
+          "text": "شاطر!",
+          "emotion": "proud",
+          "energy": 3
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            591,
+            687
+          ],
+          "text": "خطوة خطوة"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 587,
+          "cue": "wood-step",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "ضوء غابة دافي بشعاع ذهبي",
+      "visual_prompt": "Pixar-style 3D animated frame. دبدوب بيعدّي لوح لوح وماما معاه. التوت بيقرب. Warm cinematic key light (ضوء غابة دافي بشعاع ذهبي), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#B5179E', '#7DB07D', '#FFB703', '#8ECAE6']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "refrain": "خطوة خطوة",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s8",
+      "frames": [
+        690,
+        765
+      ],
+      "why": "هبوط هادي",
+      "on_screen": "المغرب. دبدوب وماما عند التوت، دبدوب مدفي في حضنها.",
+      "motion": [
+        {
+          "target": "dabdoub",
+          "type": "body",
+          "what": "دبدوب يتسند على ماما ويتثاءب",
+          "frames": [
+            690,
+            765
+          ],
+          "keys": 3
+        },
+        {
+          "target": "dabdoub",
+          "type": "face",
+          "what": "عيونه تتقفل بالتدريج",
+          "frames": [
+            708,
+            765
+          ],
+          "keys": 3
+        },
+        {
+          "target": "dabdoub",
+          "type": "fx",
+          "what": "فراشات الغروب",
+          "frames": [
+            708,
+            765
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "ثبات مع تنفّس خفيف",
+          "frames": [
+            690,
+            765
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s8v1",
+          "speaker": "dabdoub",
+          "text": "خطوة... خطوة...",
+          "emotion": "sleepy",
+          "energy": 1
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            696,
+            762
+          ],
+          "text": "خطوة خطوة"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 692,
+          "cue": "soft-chime",
+          "gain": 0.25
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "ضوء غابة دافي بشعاع ذهبي",
+      "visual_prompt": "Pixar-style 3D animated frame. المغرب. دبدوب وماما عند التوت، دبدوب مدفي في حضنها. Warm cinematic key light (ضوء غابة دافي بشعاع ذهبي), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#B5179E', '#7DB07D', '#FFB703', '#8ECAE6']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "calm_close": true,
+      "flashes_per_second": 0
+    }
+  ]
+}

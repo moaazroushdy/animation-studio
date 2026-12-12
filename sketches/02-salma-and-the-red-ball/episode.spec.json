@@ -1,0 +1,798 @@
+{
+  "film": "ep02_salma-and-the-red-ball",
+  "title_ar": "كورة سلمى الحمرا",
+  "age_band": "3-6",
+  "age_note": "يصلح لحد ١٠ كحكاية قصيرة",
+  "fps": 30,
+  "canvas": [
+    1920,
+    1080
+  ],
+  "look": {
+    "style": "Pixar-like target (إخراج مستهدف، مش 3D حقيقي: شوف README)",
+    "lighting": "شمس بعد الظهر دافية؛ إضاءة مفتاح دافية، فيل ناعم",
+    "depth_of_field": "shallow",
+    "shape_language": "أشكال مدوّرة جذابة، عيون كبيرة معبّرة، سيلويت واضح",
+    "palette": {
+      "background": "#D9F0E3",
+      "character_main": "#3E2A47",
+      "accents": [
+        "#E63946",
+        "#FFD166",
+        "#4CC9F0",
+        "#FF9F68"
+      ]
+    }
+  },
+  "characters": [
+    {
+      "id": "salma",
+      "name": "سلمى",
+      "desc": "بنت صغيرة بضفيرتين وخدود مدوّرة، فستان أصفر",
+      "voice": {
+        "pitch_st": 5,
+        "rate_wpm": 110,
+        "timbre": "بنت مرحة"
+      }
+    },
+    {
+      "id": "yousef",
+      "name": "يوسف",
+      "desc": "ولد أكبر شوية بنظارة كبيرة، هادي وفضولي",
+      "voice": {
+        "pitch_st": -1,
+        "rate_wpm": 100,
+        "timbre": "ولد/بنت أكبر هادي"
+      }
+    }
+  ],
+  "voice_cast": [
+    {
+      "id": "salma",
+      "role": "character",
+      "pitch_st": 5,
+      "rate_wpm": 110,
+      "timbre": "بنت مرحة"
+    },
+    {
+      "id": "yousef",
+      "role": "character",
+      "pitch_st": -1,
+      "rate_wpm": 100,
+      "timbre": "ولد/بنت أكبر هادي"
+    }
+  ],
+  "story": {
+    "one_line": "سلمى: عايز تلعب بالكورة وتفضل مبسوطة، بس مش عارفة تشارك بالمقدار الصح. الحل: عملوا دايرة وكل واحد له دور، واللعب وسّع للكل.",
+    "spine": {
+      "once": "سلمى عندها كورة حمرا بتحبها",
+      "every_day": "بتلعب بيها لوحدها",
+      "one_day": "شافت صحابها واقفين بيتفرجوا",
+      "b1": "مسكت الكورة وما سابتش حد يلعب",
+      "b2": "الأصحاب مشيوا، فدّتها كلها لواحد فبقت لوحدها",
+      "until": "عملوا دايرة وكل واحد له دور، واللعب وسّع للكل"
+    },
+    "want": "تلعب بالكورة وتفضل مبسوطة",
+    "flaw": "مش عارفة تشارك بالمقدار الصح",
+    "stakes": "لو مسكتها لوحدها هتفضل بتلعب لوحدها، ولو ادّتها كلها هتتفرج",
+    "virtue": {
+      "name": "الكرم",
+      "mean": "يشارك بدوره ويفضل عنده نصيب",
+      "excess": "إسراف: يدّي كل حاجة وما يفضلش له حاجة",
+      "deficiency": "بخل: يمسك كل حاجة ومايسيبش حد يلعب"
+    },
+    "moral_shown": {
+      "shot": "s4",
+      "how": "لما سلمى تمسك الكورة لوحدها، الأصحاب بيبعدوا. ولما تدّيها كلها، هي اللي تقعد بره. الدايرة بس هي اللي بتخلّي الكل يلعب."
+    },
+    "emotional_turn_shot": "s4",
+    "calm_landing_shot": "s8",
+    "hook_shot": "s1"
+  },
+  "verses": [],
+  "credits": [],
+  "shots": [
+    {
+      "id": "s1",
+      "frames": [
+        0,
+        60
+      ],
+      "why": "خطاف",
+      "on_screen": "حديقة مشمسة. كورة حمرا بتنط، سلمى بتجري وراها.",
+      "motion": [
+        {
+          "target": "salma",
+          "type": "body",
+          "what": "سلمى تجري وضفايرها تطير، الكورة تنط بقوس واضح",
+          "frames": [
+            0,
+            60
+          ],
+          "keys": 3
+        },
+        {
+          "target": "salma",
+          "type": "prop",
+          "what": "الكورة تضغط وتتمدد عند كل نطة",
+          "frames": [
+            15,
+            60
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "ثبات مع تنفّس خفيف",
+          "frames": [
+            0,
+            60
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s1v1",
+          "speaker": "salma",
+          "text": "هاتي يا كورة!",
+          "emotion": "excited",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            6,
+            57
+          ],
+          "text": "هاتي يا كورة!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 2,
+          "cue": "bounce-pop",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "شمس بعد الظهر دافية",
+      "visual_prompt": "Pixar-style 3D animated frame. حديقة مشمسة. كورة حمرا بتنط، سلمى بتجري وراها. Warm cinematic key light (شمس بعد الظهر دافية), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E63946', '#FFD166', '#4CC9F0', '#FF9F68']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "hook": true,
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s2",
+      "frames": [
+        60,
+        165
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "سلمى تحضن الكورة وتدور بيها، والأصحاب واقفين بعيد.",
+      "motion": [
+        {
+          "target": "salma",
+          "type": "body",
+          "what": "سلمى تلف وتحضن الكورة بقوة",
+          "frames": [
+            60,
+            165
+          ],
+          "keys": 3
+        },
+        {
+          "target": "salma",
+          "type": "face",
+          "what": "الأصحاب يبصّوا بشوق ويتراجعوا خطوة",
+          "frames": [
+            86,
+            165
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            60,
+            165
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s2v1",
+          "speaker": "yousef",
+          "text": "ينفع ألعب؟",
+          "emotion": "curious",
+          "energy": 2
+        },
+        {
+          "id": "s2v2",
+          "speaker": "salma",
+          "text": "لأ! دي بتاعتي!",
+          "emotion": "playful",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            66,
+            162
+          ],
+          "text": "دي بتاعتي!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 62,
+          "cue": "step-back",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "شمس بعد الظهر دافية",
+      "visual_prompt": "Pixar-style 3D animated frame. سلمى تحضن الكورة وتدور بيها، والأصحاب واقفين بعيد. Warm cinematic key light (شمس بعد الظهر دافية), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E63946', '#FFD166', '#4CC9F0', '#FF9F68']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s3",
+      "frames": [
+        165,
+        270
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "الأصحاب بيمشوا ببطء. سلمى لوحدها بالكورة.",
+      "motion": [
+        {
+          "target": "salma",
+          "type": "body",
+          "what": "الأصحاب يبعدوا بضهورهم",
+          "frames": [
+            165,
+            270
+          ],
+          "keys": 3
+        },
+        {
+          "target": "salma",
+          "type": "body",
+          "what": "سلمى تنط بالكورة لوحدها، بتبقى أصغر في الكادر",
+          "frames": [
+            191,
+            270
+          ],
+          "keys": 3
+        },
+        {
+          "target": "salma",
+          "type": "face",
+          "what": "ابتسامتها تقل",
+          "frames": [
+            191,
+            270
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            165,
+            270
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s3v1",
+          "speaker": "salma",
+          "text": "مفيش حد؟",
+          "emotion": "worried-soft",
+          "energy": 2
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            171,
+            267
+          ],
+          "text": "مفيش حد؟"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 167,
+          "cue": "wind-soft",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "شمس بعد الظهر دافية",
+      "visual_prompt": "Pixar-style 3D animated frame. الأصحاب بيمشوا ببطء. سلمى لوحدها بالكورة. Warm cinematic key light (شمس بعد الظهر دافية), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E63946', '#FFD166', '#4CC9F0', '#FF9F68']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s4",
+      "frames": [
+        270,
+        375
+      ],
+      "why": "منعطف عاطفي",
+      "on_screen": "سلمى تفتكر، وبعدين تدّي الكورة لكل واحد وتقف على جنب.",
+      "motion": [
+        {
+          "target": "salma",
+          "type": "body",
+          "what": "سلمى ترمي الكورة للأصحاب واحد ورا واحد",
+          "frames": [
+            270,
+            375
+          ],
+          "keys": 3
+        },
+        {
+          "target": "salma",
+          "type": "body",
+          "what": "الأصحاب يلعبوا ويضحكوا وسلمى تتراجع",
+          "frames": [
+            296,
+            375
+          ],
+          "keys": 3
+        },
+        {
+          "target": "salma",
+          "type": "face",
+          "what": "عيون سلمى تتّسع بالحزن اللطيف",
+          "frames": [
+            296,
+            375
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            270,
+            375
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s4v1",
+          "speaker": "salma",
+          "text": "خدوها كلكم...",
+          "emotion": "gentle",
+          "energy": 2
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            276,
+            372
+          ],
+          "text": "خدوها كلكم"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 272,
+          "cue": "pass-pass",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "شمس بعد الظهر دافية",
+      "visual_prompt": "Pixar-style 3D animated frame. سلمى تفتكر، وبعدين تدّي الكورة لكل واحد وتقف على جنب. Warm cinematic key light (شمس بعد الظهر دافية), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E63946', '#FFD166', '#4CC9F0', '#FF9F68']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "turn": true,
+      "consequence": "سلمى بتقف على جنب وبتتفرج على الكورة وهي بتلعب من غيرها. الإحساس بيتشاف في المسافة بينها وبين الدايرة.",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s5",
+      "frames": [
+        375,
+        480
+      ],
+      "why": "سؤال وسكتة",
+      "on_screen": "سلمى بتبص للكاميرا والكورة في إيد يوسف بعيد.",
+      "motion": [
+        {
+          "target": "salma",
+          "type": "face",
+          "what": "سلمى تبص للكاميرا وتستنى",
+          "frames": [
+            375,
+            480
+          ],
+          "keys": 3
+        },
+        {
+          "target": "salma",
+          "type": "idle",
+          "what": "تنفّس هادي، وإيدها بتتحرك للكورة وبترجع",
+          "frames": [
+            375,
+            480
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            375,
+            480
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s5v1",
+          "speaker": "salma",
+          "text": "طب أنا؟",
+          "emotion": "curious",
+          "energy": 3
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            381,
+            477
+          ],
+          "text": "طب أنا؟"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 377,
+          "cue": "bed-duck",
+          "gain": 0.5
+        },
+        {
+          "frame": 395,
+          "cue": "bed-duck",
+          "gain": 0.1
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "شمس بعد الظهر دافية",
+      "visual_prompt": "Pixar-style 3D animated frame. سلمى بتبص للكاميرا والكورة في إيد يوسف بعيد. Warm cinematic key light (شمس بعد الظهر دافية), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E63946', '#FFD166', '#4CC9F0', '#FF9F68']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "participation": {
+        "question": "طب أنا؟",
+        "silence_s": 1.5
+      },
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s6",
+      "frames": [
+        480,
+        585
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "يوسف يقف ويرجع الكورة لسلمى، ويشير للدايرة.",
+      "motion": [
+        {
+          "target": "salma",
+          "type": "body",
+          "what": "يوسف يمشي ويديها الكورة بإيدين مفتوحة",
+          "frames": [
+            480,
+            585
+          ],
+          "keys": 3
+        },
+        {
+          "target": "salma",
+          "type": "body",
+          "what": "الأصحاب يعملوا دايرة وكل واحد يرفع إيده",
+          "frames": [
+            506,
+            585
+          ],
+          "keys": 3
+        },
+        {
+          "target": "salma",
+          "type": "face",
+          "what": "سلمى تبتسم بدهشة",
+          "frames": [
+            506,
+            585
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            480,
+            585
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s6v1",
+          "speaker": "yousef",
+          "text": "دورك!",
+          "emotion": "cheer",
+          "energy": 4
+        },
+        {
+          "id": "s6v2",
+          "speaker": "salma",
+          "text": "دورك!",
+          "emotion": "cheer",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            486,
+            582
+          ],
+          "text": "دورك!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 482,
+          "cue": "ball-return",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "شمس بعد الظهر دافية",
+      "visual_prompt": "Pixar-style 3D animated frame. يوسف يقف ويرجع الكورة لسلمى، ويشير للدايرة. Warm cinematic key light (شمس بعد الظهر دافية), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E63946', '#FFD166', '#4CC9F0', '#FF9F68']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "refrain": "دورك!",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s7",
+      "frames": [
+        585,
+        690
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "الكورة بتطير في الدايرة، كل واحد بيضربها ويقول دورك.",
+      "motion": [
+        {
+          "target": "salma",
+          "type": "body",
+          "what": "الأصحاب يضربوا الكورة بالدور وتنط بين الإيدين",
+          "frames": [
+            585,
+            690
+          ],
+          "keys": 3
+        },
+        {
+          "target": "salma",
+          "type": "prop",
+          "what": "الكورة تضغط وتتمدد وتنط بقوس",
+          "frames": [
+            611,
+            690
+          ],
+          "keys": 3
+        },
+        {
+          "target": "salma",
+          "type": "fx",
+          "what": "فقاقيع ضحك صغيرة",
+          "frames": [
+            611,
+            690
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            585,
+            690
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s7v1",
+          "speaker": "yousef",
+          "text": "دورك!",
+          "emotion": "excited",
+          "energy": 4
+        },
+        {
+          "id": "s7v2",
+          "speaker": "salma",
+          "text": "دورك!",
+          "emotion": "excited",
+          "energy": 5
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            591,
+            687
+          ],
+          "text": "دورك!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 587,
+          "cue": "bounce-chain",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "شمس بعد الظهر دافية",
+      "visual_prompt": "Pixar-style 3D animated frame. الكورة بتطير في الدايرة، كل واحد بيضربها ويقول دورك. Warm cinematic key light (شمس بعد الظهر دافية), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E63946', '#FFD166', '#4CC9F0', '#FF9F68']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "refrain": "دورك!",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s8",
+      "frames": [
+        690,
+        765
+      ],
+      "why": "هبوط هادي",
+      "on_screen": "الدنيا بتغرّب، دايرة الأصحاب قاعدة، سلمى وسطهم متدفية.",
+      "motion": [
+        {
+          "target": "salma",
+          "type": "body",
+          "what": "الأصحاب يقعدوا يتسندوا على بعض",
+          "frames": [
+            690,
+            765
+          ],
+          "keys": 3
+        },
+        {
+          "target": "salma",
+          "type": "face",
+          "what": "سلمى تتثاءب وتبتسم",
+          "frames": [
+            708,
+            765
+          ],
+          "keys": 3
+        },
+        {
+          "target": "salma",
+          "type": "fx",
+          "what": "ضوء المغرب يخف",
+          "frames": [
+            708,
+            765
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "ثبات مع تنفّس خفيف",
+          "frames": [
+            690,
+            765
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s8v1",
+          "speaker": "salma",
+          "text": "دورك بكره...",
+          "emotion": "sleepy",
+          "energy": 1
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            696,
+            762
+          ],
+          "text": "دورك بكره"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 692,
+          "cue": "soft-chime",
+          "gain": 0.25
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "شمس بعد الظهر دافية",
+      "visual_prompt": "Pixar-style 3D animated frame. الدنيا بتغرّب، دايرة الأصحاب قاعدة، سلمى وسطهم متدفية. Warm cinematic key light (شمس بعد الظهر دافية), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E63946', '#FFD166', '#4CC9F0', '#FF9F68']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "calm_close": true,
+      "flashes_per_second": 0
+    }
+  ]
+}

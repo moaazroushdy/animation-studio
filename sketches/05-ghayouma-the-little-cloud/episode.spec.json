@@ -1,0 +1,792 @@
+{
+  "film": "ep05_ghayouma-the-little-cloud",
+  "title_ar": "غيومة الغضبانة",
+  "age_band": "3-6",
+  "age_note": "يصلح لحد ١٠",
+  "fps": 30,
+  "canvas": [
+    1920,
+    1080
+  ],
+  "look": {
+    "style": "Pixar-like target (إخراج مستهدف، مش 3D حقيقي: شوف README)",
+    "lighting": "ضوء سماوي ناعم وقوس قزح؛ إضاءة مفتاح دافية، فيل ناعم",
+    "depth_of_field": "shallow",
+    "shape_language": "أشكال مدوّرة جذابة، عيون كبيرة معبّرة، سيلويت واضح",
+    "palette": {
+      "background": "#BFE3F8",
+      "character_main": "#2B3A67",
+      "accents": [
+        "#FFFFFF",
+        "#FFB4A2",
+        "#FFD166",
+        "#B8F2E6",
+        "#C77DFF"
+      ]
+    }
+  },
+  "characters": [
+    {
+      "id": "ghayouma",
+      "name": "غيومة",
+      "desc": "سحابة بيضا ناعمة بعيون كبيرة وخدود وردي",
+      "voice": {
+        "pitch_st": 5,
+        "rate_wpm": 110,
+        "timbre": "بنت مرحة"
+      }
+    },
+    {
+      "id": "zuzu",
+      "name": "زوزو",
+      "desc": "عصفور صغير أزرق، خفيف ومتحمس",
+      "voice": {
+        "pitch_st": 2,
+        "rate_wpm": 130,
+        "timbre": "ولد نشيط"
+      }
+    }
+  ],
+  "voice_cast": [
+    {
+      "id": "ghayouma",
+      "role": "character",
+      "pitch_st": 5,
+      "rate_wpm": 110,
+      "timbre": "بنت مرحة"
+    },
+    {
+      "id": "zuzu",
+      "role": "character",
+      "pitch_st": 2,
+      "rate_wpm": 130,
+      "timbre": "ولد نشيط"
+    }
+  ],
+  "story": {
+    "one_line": "غيومة: عايز برجها يفضل واقف، بس زعلها بيطلع بقوة أو بيتكتم. الحل: قالت أنا زعلانة وتنفست وطلع قوس قزح.",
+    "spine": {
+      "once": "غيومة سحابة صغيرة بتحب البنا",
+      "every_day": "بتبني أبراج سحاب",
+      "one_day": "صاحبها وقّع برجها",
+      "b1": "انفجرت ومطرّت على الكل",
+      "b2": "كتمت زعلها فبقت رمادي",
+      "until": "قالت أنا زعلانة وتنفست وطلع قوس قزح"
+    },
+    "want": "برجها يفضل واقف",
+    "flaw": "زعلها بيطلع بقوة أو بيتكتم",
+    "stakes": "لو انفجرت هتخسر أصحابها، ولو كتمت هتفضل لوحدها رمادي",
+    "virtue": {
+      "name": "الحلم",
+      "mean": "يحس بالزعل ويقوله بهدوء",
+      "excess": "غضب منفلت: ينفجر ويبلّل الكل",
+      "deficiency": "كتمان وبلادة: يخبّي زعله ويبقى رمادي ومنعزل"
+    },
+    "moral_shown": {
+      "shot": "s4",
+      "how": "لما تنفجر بتبلل أصحابها وبيبعدوا، ولما تكتم بتتحول لرمادي ساكت. لما تقول 'أنا زعلانة' وتتنفس، يطلع القوس."
+    },
+    "emotional_turn_shot": "s4",
+    "calm_landing_shot": "s8",
+    "hook_shot": "s1"
+  },
+  "verses": [],
+  "credits": [],
+  "shots": [
+    {
+      "id": "s1",
+      "frames": [
+        0,
+        60
+      ],
+      "why": "خطاف",
+      "on_screen": "سماء صافية. غيومة بتنط وتبني برج سحاب صغير.",
+      "motion": [
+        {
+          "target": "ghayouma",
+          "type": "body",
+          "what": "غيومة تنط وتتمدد وتضغط عند كل نطة",
+          "frames": [
+            0,
+            60
+          ],
+          "keys": 3
+        },
+        {
+          "target": "ghayouma",
+          "type": "prop",
+          "what": "برج السحاب يطلع طبقة طبقة",
+          "frames": [
+            15,
+            60
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "ثبات مع تنفّس خفيف",
+          "frames": [
+            0,
+            60
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s1v1",
+          "speaker": "ghayouma",
+          "text": "برجي حلو!",
+          "emotion": "excited",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            6,
+            57
+          ],
+          "text": "برجي حلو!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 2,
+          "cue": "boing",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "ضوء سماوي ناعم وقوس قزح",
+      "visual_prompt": "Pixar-style 3D animated frame. سماء صافية. غيومة بتنط وتبني برج سحاب صغير. Warm cinematic key light (ضوء سماوي ناعم وقوس قزح), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#FFFFFF', '#FFB4A2', '#FFD166', '#B8F2E6', '#C77DFF']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "hook": true,
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s2",
+      "frames": [
+        60,
+        165
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "زوزو العصفور يطير حوالين البرج بمرح.",
+      "motion": [
+        {
+          "target": "ghayouma",
+          "type": "body",
+          "what": "زوزو يطير بحركة متعرجة حوالين البرج",
+          "frames": [
+            60,
+            165
+          ],
+          "keys": 3
+        },
+        {
+          "target": "ghayouma",
+          "type": "face",
+          "what": "غيومة تضحك وتتابعه بعيونها",
+          "frames": [
+            86,
+            165
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            60,
+            165
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s2v1",
+          "speaker": "zuzu",
+          "text": "واااو!",
+          "emotion": "cheer",
+          "energy": 4
+        },
+        {
+          "id": "s2v2",
+          "speaker": "ghayouma",
+          "text": "احذر!",
+          "emotion": "playful",
+          "energy": 3
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            66,
+            162
+          ],
+          "text": "واااو!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 62,
+          "cue": "flutter",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "ضوء سماوي ناعم وقوس قزح",
+      "visual_prompt": "Pixar-style 3D animated frame. زوزو العصفور يطير حوالين البرج بمرح. Warm cinematic key light (ضوء سماوي ناعم وقوس قزح), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#FFFFFF', '#FFB4A2', '#FFD166', '#B8F2E6', '#C77DFF']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s3",
+      "frames": [
+        165,
+        270
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "زوزو يخبط البرج بالغلط والبرج يتبعثر.",
+      "motion": [
+        {
+          "target": "ghayouma",
+          "type": "body",
+          "what": "زوزو يخبط البرج بجناحه",
+          "frames": [
+            165,
+            270
+          ],
+          "keys": 3
+        },
+        {
+          "target": "ghayouma",
+          "type": "prop",
+          "what": "البرج يتبعثر لقطع سحاب ناعمة",
+          "frames": [
+            191,
+            270
+          ],
+          "keys": 3
+        },
+        {
+          "target": "ghayouma",
+          "type": "face",
+          "what": "غيومة تتجمد وتتفاجأ",
+          "frames": [
+            191,
+            270
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            165,
+            270
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s3v1",
+          "speaker": "zuzu",
+          "text": "أوبس!",
+          "emotion": "surprised",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            171,
+            267
+          ],
+          "text": "أوبس!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 167,
+          "cue": "puff-fall",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "ضوء سماوي ناعم وقوس قزح",
+      "visual_prompt": "Pixar-style 3D animated frame. زوزو يخبط البرج بالغلط والبرج يتبعثر. Warm cinematic key light (ضوء سماوي ناعم وقوس قزح), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#FFFFFF', '#FFB4A2', '#FFD166', '#B8F2E6', '#C77DFF']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s4",
+      "frames": [
+        270,
+        375
+      ],
+      "why": "منعطف عاطفي",
+      "on_screen": "غيومة تتنفخ وتغمق وتمطر رذاذ على زوزو والأصحاب.",
+      "motion": [
+        {
+          "target": "ghayouma",
+          "type": "body",
+          "what": "غيومة تتنفخ وتغمق وتهتز",
+          "frames": [
+            270,
+            375
+          ],
+          "keys": 3
+        },
+        {
+          "target": "ghayouma",
+          "type": "fx",
+          "what": "رذاذ بارد ناعم ينزل على زوزو",
+          "frames": [
+            296,
+            375
+          ],
+          "keys": 3
+        },
+        {
+          "target": "ghayouma",
+          "type": "face",
+          "what": "زوزو يتبلل ويتراجع بحزن",
+          "frames": [
+            296,
+            375
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            270,
+            375
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s4v1",
+          "speaker": "ghayouma",
+          "text": "كده مش حلو!",
+          "emotion": "playful",
+          "energy": 5
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            276,
+            372
+          ],
+          "text": "كده مش حلو!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 272,
+          "cue": "rain-soft",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "ضوء سماوي ناعم وقوس قزح",
+      "visual_prompt": "Pixar-style 3D animated frame. غيومة تتنفخ وتغمق وتمطر رذاذ على زوزو والأصحاب. Warm cinematic key light (ضوء سماوي ناعم وقوس قزح), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#FFFFFF', '#FFB4A2', '#FFD166', '#B8F2E6', '#C77DFF']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "turn": true,
+      "consequence": "زوزو مبلول ومتراجع. المطر نزل على صاحبها. النتيجة بتتشاف على ريش زوزو المبلول.",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s5",
+      "frames": [
+        375,
+        480
+      ],
+      "why": "سؤال وسكتة",
+      "on_screen": "غيومة تبص للكاميرا وزوزو بعيد مبلول. الدنيا هادية.",
+      "motion": [
+        {
+          "target": "ghayouma",
+          "type": "face",
+          "what": "غيومة تبص للكاميرا وتهدّى",
+          "frames": [
+            375,
+            480
+          ],
+          "keys": 3
+        },
+        {
+          "target": "ghayouma",
+          "type": "idle",
+          "what": "تنفّس بطيء وغيمة صغيرة تتنفخ وتهدّى",
+          "frames": [
+            375,
+            480
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            375,
+            480
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s5v1",
+          "speaker": "ghayouma",
+          "text": "أعمل إيه؟",
+          "emotion": "curious",
+          "energy": 3
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            381,
+            477
+          ],
+          "text": "أعمل إيه؟"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 377,
+          "cue": "bed-duck",
+          "gain": 0.5
+        },
+        {
+          "frame": 395,
+          "cue": "bed-duck",
+          "gain": 0.1
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "ضوء سماوي ناعم وقوس قزح",
+      "visual_prompt": "Pixar-style 3D animated frame. غيومة تبص للكاميرا وزوزو بعيد مبلول. الدنيا هادية. Warm cinematic key light (ضوء سماوي ناعم وقوس قزح), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#FFFFFF', '#FFB4A2', '#FFD166', '#B8F2E6', '#C77DFF']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "participation": {
+        "question": "أعمل إيه؟",
+        "silence_s": 1.5
+      },
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s6",
+      "frames": [
+        480,
+        585
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "غيومة تغمض عينيها وتاخد نفس عميق، السحاب بتاعها يتنفخ ويهدّى.",
+      "motion": [
+        {
+          "target": "ghayouma",
+          "type": "body",
+          "what": "غيومة تاخد نفس عميق وتتمدد وبعدين تفرّغه ببطء",
+          "frames": [
+            480,
+            585
+          ],
+          "keys": 3
+        },
+        {
+          "target": "ghayouma",
+          "type": "fx",
+          "what": "نفسها يطلع سحابة صغيرة بيضا",
+          "frames": [
+            506,
+            585
+          ],
+          "keys": 3
+        },
+        {
+          "target": "ghayouma",
+          "type": "face",
+          "what": "وشها يرتاح",
+          "frames": [
+            506,
+            585
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            480,
+            585
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s6v1",
+          "speaker": "ghayouma",
+          "text": "نفس عميق.",
+          "emotion": "gentle",
+          "energy": 2
+        },
+        {
+          "id": "s6v2",
+          "speaker": "zuzu",
+          "text": "نفس عميق.",
+          "emotion": "warm",
+          "energy": 3
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            486,
+            582
+          ],
+          "text": "نفس عميق"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 482,
+          "cue": "breath-soft",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "ضوء سماوي ناعم وقوس قزح",
+      "visual_prompt": "Pixar-style 3D animated frame. غيومة تغمض عينيها وتاخد نفس عميق، السحاب بتاعها يتنفخ ويهدّى. Warm cinematic key light (ضوء سماوي ناعم وقوس قزح), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#FFFFFF', '#FFB4A2', '#FFD166', '#B8F2E6', '#C77DFF']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "refrain": "نفس عميق",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s7",
+      "frames": [
+        585,
+        690
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "غيومة تقول لزوزو إنها زعلانة وتطلع قوس قزح صغير.",
+      "motion": [
+        {
+          "target": "ghayouma",
+          "type": "body",
+          "what": "غيومة تقرّب من زوزو وتمسك جناحه",
+          "frames": [
+            585,
+            690
+          ],
+          "keys": 3
+        },
+        {
+          "target": "ghayouma",
+          "type": "fx",
+          "what": "قوس قزح صغير يطلع من نفسها",
+          "frames": [
+            611,
+            690
+          ],
+          "keys": 3
+        },
+        {
+          "target": "ghayouma",
+          "type": "face",
+          "what": "زوزو يبتسم ويتنفس معاها",
+          "frames": [
+            611,
+            690
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            585,
+            690
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s7v1",
+          "speaker": "ghayouma",
+          "text": "أنا زعلانة... بس دلوقتي هديت.",
+          "emotion": "warm",
+          "energy": 3
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            591,
+            687
+          ],
+          "text": "أنا زعلانة"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 587,
+          "cue": "rainbow-chime",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "ضوء سماوي ناعم وقوس قزح",
+      "visual_prompt": "Pixar-style 3D animated frame. غيومة تقول لزوزو إنها زعلانة وتطلع قوس قزح صغير. Warm cinematic key light (ضوء سماوي ناعم وقوس قزح), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#FFFFFF', '#FFB4A2', '#FFD166', '#B8F2E6', '#C77DFF']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s8",
+      "frames": [
+        690,
+        765
+      ],
+      "why": "هبوط هادي",
+      "on_screen": "الكل تحت القوس. غيومة وزوزو بيتنفسوا مع بعض.",
+      "motion": [
+        {
+          "target": "ghayouma",
+          "type": "body",
+          "what": "غيومة وزوزو يتنفسوا مع بعض ببطء",
+          "frames": [
+            690,
+            765
+          ],
+          "keys": 3
+        },
+        {
+          "target": "ghayouma",
+          "type": "face",
+          "what": "عيونهم تتقفل",
+          "frames": [
+            708,
+            765
+          ],
+          "keys": 3
+        },
+        {
+          "target": "ghayouma",
+          "type": "fx",
+          "what": "القوس ينور بهدوء",
+          "frames": [
+            708,
+            765
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "ثبات مع تنفّس خفيف",
+          "frames": [
+            690,
+            765
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s8v1",
+          "speaker": "ghayouma",
+          "text": "نفس عميق...",
+          "emotion": "sleepy",
+          "energy": 1
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            696,
+            762
+          ],
+          "text": "نفس عميق"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 692,
+          "cue": "soft-chime",
+          "gain": 0.25
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "ضوء سماوي ناعم وقوس قزح",
+      "visual_prompt": "Pixar-style 3D animated frame. الكل تحت القوس. غيومة وزوزو بيتنفسوا مع بعض. Warm cinematic key light (ضوء سماوي ناعم وقوس قزح), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#FFFFFF', '#FFB4A2', '#FFD166', '#B8F2E6', '#C77DFF']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "refrain": "نفس عميق",
+      "calm_close": true,
+      "flashes_per_second": 0
+    }
+  ]
+}

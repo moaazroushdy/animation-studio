@@ -1,0 +1,31 @@
+{
+  "_note": "قواعد تشغيل مبدئية، مش نتائج دراسات. الرفضين اللي اتحددوا من صاحب المشروع: صور ثابتة من غير حركة، وصوت راوي واحد مسطّح. باقي الأرقام تتعدّل بعد التجربة.",
+  "motion": {
+    "min_shot_motion_coverage": 0.6,
+    "min_keys_per_motion": 2,
+    "min_runtime_character_motion": 0.75,
+    "character_motion_types": ["body", "face", "prop", "fx"],
+    "allowed_types": ["body", "face", "prop", "fx", "idle", "camera"]
+  },
+  "voice": {
+    "allowed_emotions": ["warm", "excited", "curious", "gentle", "surprised", "proud", "sleepy", "playful", "worried-soft", "cheer"],
+    "min_distinct_emotions": 3,
+    "min_energy_range": 2,
+    "max_consecutive_same_delivery": 2,
+    "min_pitch_gap_semitones": 3.0,
+    "min_rate_gap_wpm": 20,
+    "min_voices": 2
+  },
+  "look": {
+    "min_character_bg_contrast": 3.0,
+    "max_accent_colors": 5,
+    "required_style_fields": ["lighting", "depth_of_field", "shape_language"]
+  },
+  "file": {
+    "analysis_fps": 10,
+    "frozen_pair_diff": 0.4,
+    "max_shot_frozen_ratio": 0.5,
+    "min_f0_std_semitones": 1.5,
+    "min_speaker_median_gap_semitones": 2.0
+  }
+}

@@ -1,0 +1,832 @@
+{
+  "film": "ep04_lulu-and-the-flowerpot",
+  "title_ar": "لولو والأصيص اللي اتكسر",
+  "age_band": "6-10",
+  "age_note": "يصلح من ٦ لـ ١٠",
+  "fps": 30,
+  "canvas": [
+    1920,
+    1080
+  ],
+  "look": {
+    "style": "Pixar-like target (إخراج مستهدف، مش 3D حقيقي: شوف README)",
+    "lighting": "ضوء بيت دافي وشباك مطر؛ إضاءة مفتاح دافية، فيل ناعم",
+    "depth_of_field": "shallow",
+    "shape_language": "أشكال مدوّرة جذابة، عيون كبيرة معبّرة، سيلويت واضح",
+    "palette": {
+      "background": "#FFEFD6",
+      "character_main": "#4A2C2A",
+      "accents": [
+        "#E76F51",
+        "#2A9D8F",
+        "#E9C46A",
+        "#8D99AE"
+      ]
+    }
+  },
+  "characters": [
+    {
+      "id": "lulu",
+      "name": "لولو",
+      "desc": "قطة صغيرة برتقالي بخطوط، ديل طويل وعيون خضرا",
+      "voice": {
+        "pitch_st": 5,
+        "rate_wpm": 110,
+        "timbre": "بنت مرحة"
+      }
+    },
+    {
+      "id": "mama",
+      "name": "ماما قطة",
+      "desc": "قطة رمادي هادية وعيون عسلية",
+      "voice": {
+        "pitch_st": -5,
+        "rate_wpm": 80,
+        "timbre": "أم دافية"
+      }
+    },
+    {
+      "id": "zaki",
+      "name": "زكي",
+      "desc": "أخو لولو الأكبر، قط رمادي بنظارة صغيرة",
+      "voice": {
+        "pitch_st": 2,
+        "rate_wpm": 130,
+        "timbre": "ولد نشيط"
+      }
+    }
+  ],
+  "voice_cast": [
+    {
+      "id": "lulu",
+      "role": "character",
+      "pitch_st": 5,
+      "rate_wpm": 110,
+      "timbre": "بنت مرحة"
+    },
+    {
+      "id": "mama",
+      "role": "character",
+      "pitch_st": -5,
+      "rate_wpm": 80,
+      "timbre": "أم دافية"
+    },
+    {
+      "id": "zaki",
+      "role": "character",
+      "pitch_st": 2,
+      "rate_wpm": 130,
+      "timbre": "ولد نشيط"
+    }
+  ],
+  "story": {
+    "one_line": "لولو: عايز تتجنب الزعل، بس بتهرب من المسؤولية. الحل: قالت الحقيقة بلطف، ولزقوا الأصيص مع بعض.",
+    "spine": {
+      "once": "لولو قطة صغيرة مشاغبة",
+      "every_day": "بتلعب في الصالة",
+      "one_day": "كسرت أصيص ماما",
+      "b1": "خبّت الحتت وقالت مش أنا",
+      "b2": "العقدة الرمادية كبرت ومابقتش تعرف تلعب",
+      "until": "قالت الحقيقة بلطف، ولزقوا الأصيص مع بعض"
+    },
+    "want": "تتجنب الزعل",
+    "flaw": "بتهرب من المسؤولية",
+    "stakes": "لو فضلت تكدب العقدة هتكبر وماتقدرش تلعب، ولو فضفضت بكل حاجة هتبوّظ مفاجأة أخوها",
+    "virtue": {
+      "name": "الصدق",
+      "mean": "يقول الحقيقة بلطف وفي وقتها، ويحفظ سر صاحبه",
+      "excess": "كذب: يخبّي ويدّعي إن حد تاني عملها (أو يتباهى بحاجة ماعملهاش)",
+      "deficiency": "سذاجة: يفضفض بكل حاجة حتى سر مفاجأة صاحبه"
+    },
+    "moral_shown": {
+      "shot": "s4",
+      "how": "العقدة الرمادية تكبر مع الكذبة وتختفي لما تتقال الحقيقة. وفي نفس الوقت مفاجأة عيد ميلاد أخوها ماتتقالش."
+    },
+    "emotional_turn_shot": "s4",
+    "calm_landing_shot": "s8",
+    "hook_shot": "s1"
+  },
+  "verses": [],
+  "credits": [],
+  "shots": [
+    {
+      "id": "s1",
+      "frames": [
+        0,
+        60
+      ],
+      "why": "خطاف",
+      "on_screen": "صالة دافية. لولو بتجري ورا كرة خيط.",
+      "motion": [
+        {
+          "target": "lulu",
+          "type": "body",
+          "what": "لولو تنط وتجري ورا الخيط، ديلها يتمايل",
+          "frames": [
+            0,
+            60
+          ],
+          "keys": 3
+        },
+        {
+          "target": "lulu",
+          "type": "prop",
+          "what": "الخيط يتلف ويلف",
+          "frames": [
+            15,
+            60
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "ثبات مع تنفّس خفيف",
+          "frames": [
+            0,
+            60
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s1v1",
+          "speaker": "lulu",
+          "text": "هاتيك!",
+          "emotion": "excited",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            6,
+            57
+          ],
+          "text": "هاتيك!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 2,
+          "cue": "boing",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "ضوء بيت دافي وشباك مطر",
+      "visual_prompt": "Pixar-style 3D animated frame. صالة دافية. لولو بتجري ورا كرة خيط. Warm cinematic key light (ضوء بيت دافي وشباك مطر), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E76F51', '#2A9D8F', '#E9C46A', '#8D99AE']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "hook": true,
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s2",
+      "frames": [
+        60,
+        150
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "لولو تخبط أصيص ورد على الترابيزة. بيقع ببطء ويتكسر.",
+      "motion": [
+        {
+          "target": "lulu",
+          "type": "body",
+          "what": "لولو تقفز وتخبط الأصيص بإيدها",
+          "frames": [
+            60,
+            150
+          ],
+          "keys": 3
+        },
+        {
+          "target": "lulu",
+          "type": "prop",
+          "what": "الأصيص يقع ويتكسر لحتت ناعمة",
+          "frames": [
+            82,
+            150
+          ],
+          "keys": 3
+        },
+        {
+          "target": "lulu",
+          "type": "face",
+          "what": "عيون لولو تتّسع",
+          "frames": [
+            82,
+            150
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            60,
+            150
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s2v1",
+          "speaker": "lulu",
+          "text": "أوبس...",
+          "emotion": "surprised",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            66,
+            147
+          ],
+          "text": "أوبس"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 62,
+          "cue": "crack-soft",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "ضوء بيت دافي وشباك مطر",
+      "visual_prompt": "Pixar-style 3D animated frame. لولو تخبط أصيص ورد على الترابيزة. بيقع ببطء ويتكسر. Warm cinematic key light (ضوء بيت دافي وشباك مطر), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E76F51', '#2A9D8F', '#E9C46A', '#8D99AE']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s3",
+      "frames": [
+        150,
+        270
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "لولو تخبّي الحتت تحت السجادة. زكي يدخل ويسأل.",
+      "motion": [
+        {
+          "target": "lulu",
+          "type": "body",
+          "what": "لولو تلم الحتت وتدفنها تحت السجادة",
+          "frames": [
+            150,
+            270
+          ],
+          "keys": 3
+        },
+        {
+          "target": "lulu",
+          "type": "body",
+          "what": "زكي يدخل ويبص حواليه",
+          "frames": [
+            180,
+            270
+          ],
+          "keys": 3
+        },
+        {
+          "target": "lulu",
+          "type": "face",
+          "what": "لولو تبتسم ابتسامة مصطنعة",
+          "frames": [
+            180,
+            270
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            150,
+            270
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s3v1",
+          "speaker": "zaki",
+          "text": "مين كسر الأصيص؟",
+          "emotion": "curious",
+          "energy": 3
+        },
+        {
+          "id": "s3v2",
+          "speaker": "lulu",
+          "text": "مش أنا!",
+          "emotion": "playful",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            156,
+            267
+          ],
+          "text": "مش أنا!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 152,
+          "cue": "rug-slide",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "ضوء بيت دافي وشباك مطر",
+      "visual_prompt": "Pixar-style 3D animated frame. لولو تخبّي الحتت تحت السجادة. زكي يدخل ويسأل. Warm cinematic key light (ضوء بيت دافي وشباك مطر), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E76F51', '#2A9D8F', '#E9C46A', '#8D99AE']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s4",
+      "frames": [
+        270,
+        390
+      ],
+      "why": "منعطف عاطفي",
+      "on_screen": "لولو في ركنها. عقدة رمادية صغيرة بتظهر على بطنها وتكبر.",
+      "motion": [
+        {
+          "target": "lulu",
+          "type": "body",
+          "what": "لولو تنكمش وتبعد عن اللعب",
+          "frames": [
+            270,
+            390
+          ],
+          "keys": 3
+        },
+        {
+          "target": "lulu",
+          "type": "fx",
+          "what": "سحابة رمادية صغيرة تتكون عند بطنها وتتضخم",
+          "frames": [
+            300,
+            390
+          ],
+          "keys": 3
+        },
+        {
+          "target": "lulu",
+          "type": "face",
+          "what": "وشها يبقى تعبان ومشدود",
+          "frames": [
+            300,
+            390
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            270,
+            390
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s4v1",
+          "speaker": "lulu",
+          "text": "بطني تقيلة...",
+          "emotion": "worried-soft",
+          "energy": 2
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            276,
+            387
+          ],
+          "text": "بطني تقيلة"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 272,
+          "cue": "low-hum",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "ضوء بيت دافي وشباك مطر",
+      "visual_prompt": "Pixar-style 3D animated frame. لولو في ركنها. عقدة رمادية صغيرة بتظهر على بطنها وتكبر. Warm cinematic key light (ضوء بيت دافي وشباك مطر), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E76F51', '#2A9D8F', '#E9C46A', '#8D99AE']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "turn": true,
+      "consequence": "العقدة الرمادية بتكبر على بطنها وبتمنعها تلعب. الإحساس بيتشاف مش بيتقال.",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s5",
+      "frames": [
+        390,
+        495
+      ],
+      "why": "سؤال وسكتة",
+      "on_screen": "زكي يهمس لها عن مفاجأة ميلاده، ولولو بتبص للكاميرا.",
+      "motion": [
+        {
+          "target": "lulu",
+          "type": "face",
+          "what": "لولو تبص للكاميرا وتفكر",
+          "frames": [
+            390,
+            495
+          ],
+          "keys": 3
+        },
+        {
+          "target": "lulu",
+          "type": "idle",
+          "what": "تنفّس بطيء والعقدة تهتز",
+          "frames": [
+            390,
+            495
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            390,
+            495
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s5v1",
+          "speaker": "lulu",
+          "text": "أقول ولا لأ؟",
+          "emotion": "curious",
+          "energy": 3
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            396,
+            492
+          ],
+          "text": "أقول ولا لأ؟"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 392,
+          "cue": "bed-duck",
+          "gain": 0.5
+        },
+        {
+          "frame": 410,
+          "cue": "bed-duck",
+          "gain": 0.1
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "ضوء بيت دافي وشباك مطر",
+      "visual_prompt": "Pixar-style 3D animated frame. زكي يهمس لها عن مفاجأة ميلاده، ولولو بتبص للكاميرا. Warm cinematic key light (ضوء بيت دافي وشباك مطر), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E76F51', '#2A9D8F', '#E9C46A', '#8D99AE']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "participation": {
+        "question": "أقول ولا لأ؟",
+        "silence_s": 1.5
+      },
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s6",
+      "frames": [
+        495,
+        615
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "لولو تروح لماما وتطلع الحتت وتقول الحقيقة بلطف.",
+      "motion": [
+        {
+          "target": "lulu",
+          "type": "body",
+          "what": "لولو تطلع الحتت وتحطها قدام ماما",
+          "frames": [
+            495,
+            615
+          ],
+          "keys": 3
+        },
+        {
+          "target": "lulu",
+          "type": "face",
+          "what": "عينيها تدمع شوية وتبص في عين ماما",
+          "frames": [
+            525,
+            615
+          ],
+          "keys": 3
+        },
+        {
+          "target": "lulu",
+          "type": "fx",
+          "what": "العقدة الرمادية تصغر",
+          "frames": [
+            525,
+            615
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            495,
+            615
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s6v1",
+          "speaker": "lulu",
+          "text": "أنا اللي كسرته. آسفة.",
+          "emotion": "gentle",
+          "energy": 2
+        },
+        {
+          "id": "s6v2",
+          "speaker": "mama",
+          "text": "الحقيقة خفيفة.",
+          "emotion": "warm",
+          "energy": 3
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            501,
+            612
+          ],
+          "text": "الحقيقة خفيفة"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 497,
+          "cue": "soft-chime",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "ضوء بيت دافي وشباك مطر",
+      "visual_prompt": "Pixar-style 3D animated frame. لولو تروح لماما وتطلع الحتت وتقول الحقيقة بلطف. Warm cinematic key light (ضوء بيت دافي وشباك مطر), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E76F51', '#2A9D8F', '#E9C46A', '#8D99AE']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "refrain": "الحقيقة خفيفة",
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s7",
+      "frames": [
+        615,
+        735
+      ],
+      "why": "تقدّم القصة",
+      "on_screen": "زكي يسأل لولو عن اللي ورا ضهرها. تبتسم وتحفظ سر الهدية.",
+      "motion": [
+        {
+          "target": "lulu",
+          "type": "body",
+          "what": "لولو تخبّي هدية ورا ضهرها وتهز ديلها",
+          "frames": [
+            615,
+            735
+          ],
+          "keys": 3
+        },
+        {
+          "target": "lulu",
+          "type": "body",
+          "what": "زكي يميل ويحاول يبص",
+          "frames": [
+            645,
+            735
+          ],
+          "keys": 3
+        },
+        {
+          "target": "lulu",
+          "type": "face",
+          "what": "لولو تبتسم بمرح",
+          "frames": [
+            645,
+            735
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "دفع بطيء ناعم للأمام",
+          "frames": [
+            615,
+            735
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s7v1",
+          "speaker": "zaki",
+          "text": "إيه ده؟",
+          "emotion": "curious",
+          "energy": 3
+        },
+        {
+          "id": "s7v2",
+          "speaker": "lulu",
+          "text": "مفاجأة! ماقدرش أقول.",
+          "emotion": "playful",
+          "energy": 4
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            621,
+            732
+          ],
+          "text": "مفاجأة!"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 617,
+          "cue": "tiptoe",
+          "gain": 0.5
+        }
+      ],
+      "camera": {
+        "lens_mm": 35,
+        "dof": "shallow"
+      },
+      "light": "ضوء بيت دافي وشباك مطر",
+      "visual_prompt": "Pixar-style 3D animated frame. زكي يسأل لولو عن اللي ورا ضهرها. تبتسم وتحفظ سر الهدية. Warm cinematic key light (ضوء بيت دافي وشباك مطر), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E76F51', '#2A9D8F', '#E9C46A', '#8D99AE']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "flashes_per_second": 0
+    },
+    {
+      "id": "s8",
+      "frames": [
+        735,
+        825
+      ],
+      "why": "هبوط هادي",
+      "on_screen": "لولو وماما بيلزقوا الأصيص. مطر خفيف برا.",
+      "motion": [
+        {
+          "target": "lulu",
+          "type": "body",
+          "what": "لولو وماما يلزقوا الحتت مع بعض",
+          "frames": [
+            735,
+            825
+          ],
+          "keys": 3
+        },
+        {
+          "target": "lulu",
+          "type": "face",
+          "what": "لولو تبتسم براحة",
+          "frames": [
+            757,
+            825
+          ],
+          "keys": 3
+        },
+        {
+          "target": "lulu",
+          "type": "fx",
+          "what": "مطر خفيف على الشباك",
+          "frames": [
+            757,
+            825
+          ],
+          "keys": 3
+        },
+        {
+          "target": "camera",
+          "type": "camera",
+          "what": "ثبات مع تنفّس خفيف",
+          "frames": [
+            735,
+            825
+          ],
+          "keys": 2
+        }
+      ],
+      "voice": [
+        {
+          "id": "s8v1",
+          "speaker": "lulu",
+          "text": "خفيفة...",
+          "emotion": "sleepy",
+          "energy": 1
+        },
+        {
+          "id": "s8v2",
+          "speaker": "mama",
+          "text": "الحقيقة خفيفة.",
+          "emotion": "warm",
+          "energy": 2
+        }
+      ],
+      "captions": [
+        {
+          "frames": [
+            741,
+            822
+          ],
+          "text": "الحقيقة خفيفة"
+        }
+      ],
+      "sound": [
+        {
+          "frame": 737,
+          "cue": "soft-chime",
+          "gain": 0.25
+        }
+      ],
+      "camera": {
+        "lens_mm": 50,
+        "dof": "shallow"
+      },
+      "light": "ضوء بيت دافي وشباك مطر",
+      "visual_prompt": "Pixar-style 3D animated frame. لولو وماما بيلزقوا الأصيص. مطر خفيف برا. Warm cinematic key light (ضوء بيت دافي وشباك مطر), shallow depth of field, rounded appealing characters, big expressive eyes, saturated but soft palette ['#E76F51', '#2A9D8F', '#E9C46A', '#8D99AE']. Keep character identity exactly from the character sheet. No text.",
+      "refs": [
+        "character_sheet",
+        "blockout"
+      ],
+      "refrain": "الحقيقة خفيفة",
+      "calm_close": true,
+      "flashes_per_second": 0
+    }
+  ]
+}
