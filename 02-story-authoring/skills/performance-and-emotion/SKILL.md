@@ -41,3 +41,6 @@ description: "التمثيل والإيموشن في الأنيميشن: إزا�
 - `animation_gate.py` بيرفض أي لقطة مفيهاش حركة `face`/`body` غير كاميرا.
 - `motion_check.py` بيمسك الإطارات المتجمدة في الملف الناتج.
 - كل لقطة في الـ spec فيها `motion` بأنواع (body/face/prop/fx/idle) و`keys` ≥ ٢: **الوضعية مش صورة واحدة**.
+
+## Emotional voice storytelling (2026-12-14)
+Mandatory companion: `07-voice-and-sound/skills/emotional-voice-storytelling/SKILL.md` — emotion arc per beat, character-emotion description while speaking, voice-direction sheet, 7/7 QC. Load at script and voice stages.

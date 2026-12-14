@@ -10,4 +10,5 @@
 
 ## السكيلز
 - `skills/voice-casting-and-narration`
+- `skills/emotional-voice-storytelling` — الصوت بيحسّ وهو بيحكي: قوس مشاعر لكل نبضة + ورقة توجيه صوت (إلزامي في السكريبت والصوت)
 - `skills/quran-and-hadith`
