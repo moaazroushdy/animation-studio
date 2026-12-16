@@ -61,6 +61,7 @@
 |---|---|---|
 | `viral-mechanics` | `01-brief-and-concept/skills/` | الانتشار: العاطفة عالية الإثارة، STEPPS، MAYA، واقع المنصة |
 | `attention-and-hooks` | `01-brief-and-concept/skills/` | أول ٣ ثواني، الفجوة المعرفية، الإيقاع، كسر النمط، منحنى الانتباه |
+| `search-demand` | `01-brief-and-concept/skills/` | الأهل بيدوروا على إيه فعلاً (اقتراحات يوتيوب وجوجل + تريندز مصر، بتاريخ)؛ موضوع القصة وعبارة العنوان |
 | `hollywood-story-craft` | `02-story-authoring/skills/` | إزاي بيكسار/ديزني بتبني: القصة الأول، البساطة، الجاذبية، story reel، Braintrust |
 | `kids-story-structure` | `02-story-authoring/skills/` | بنية الحلقة القصيرة للأطفال |
 | `masha-engagement-deconstruction` | `02-story-authoring/skills/` | تشريح ماشا والدب وميكانيكا الجذب + مواصفات الشخصية + تحويلها للقيم |
