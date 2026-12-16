@@ -31,3 +31,6 @@ description: "بوابة الجودة النهائية قبل النشر: تشي
 
 ## ٣. السجل
 كل فحص بيتكتب في `09-build-and-qa/records/<film>-gate.md` بالتاريخ، الأرقام اللي اتقرت، والملف اللي اتقاس. **"عدّى" من غير رقم = مش عدّى.**
+
+## Symptom→Cause→Fix gate (2026-12-16)
+Mandatory skill: `09-build-and-qa/skills/symptom-cause-fix-diagnostics/SKILL.md`. Score Promise/Tension/Know/Teach/Feel Seen/Yourself/Past Results 0/1/2 before release; primary row = 2. Relevance/trust judged by parents/teachers; comment and buyer asks target adults only, never children; safety vetoes outrank the score. Post-release diagnosis uses denominators, comparable median, earliest broken stage, rival causes, one-variable decision.
