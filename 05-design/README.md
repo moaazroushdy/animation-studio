@@ -12,6 +12,7 @@
 ## السكيلز
 - `skills/character-design-art-direction`
 - `skills/kids-colour`
+- `skills/fine-arts-character-drawing` (بوابة جمال الشخصية: rubric avg ≥8، ولا محور <7، وحظر Kindergarten Figure)
 
 ## المستهدف البصري
 Pixar-like: إضاءة سينمائية دافية، ألوان مشبعة ناعمة، أشكال مدوّرة، وجوه معبّرة، عمق ميدان ضحل. **الصور المولّدة بتقرّب، مش 3D حقيقي.**
