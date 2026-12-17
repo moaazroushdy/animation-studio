@@ -135,3 +135,7 @@ python3 sketches/build.py           # يولّد الـ specs و INDEX
 
 ## Roblox Story System (added 2026-12-17)
 Skill: `skills/roblox-story-system/SKILL.md` — channel brand kit + 4-niche formula library (In This Town / Huss Huss Huss / Stand / Karma), uniqueness engine, idea-prompt and upload-package rules. Pipeline: idea (niche+uniqueness gate) -> script (hook sentence 1, <=4 characters/places, seeable beats) -> packaging (5 counted titles, pinned comment) -> publish checklist. Gate additions never lower existing rules: hook <=3s, rule visible Frame 0, twist/callback ending, no "Roblox" in name/handle/logo.
+
+
+## Closa Layers & Character Motion (2026-12-17)
+Skill: `skills/closa-layers-character-motion/SKILL.md` — layered scenes (background/mid/character-rig/foreground-FX/text), parallax, rigged beat-synced character movement, professional drawing standard, Closa gold/black fingerprint leads, storytelling skills (roblox-story-system, animated-story-studio, viral-stickman-shorts, emotional-voice) employed per directing stage. Gate: layers+parallax+rig+beat-sync required.
