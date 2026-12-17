@@ -132,3 +132,6 @@ python3 sketches/build.py           # يولّد الـ specs و INDEX
 
 ## الترخيص
 الكود والوثائق: MIT (`LICENSE`). الصور في `examples/` مولّدة للعرض. التلاوات مش في الريبو.
+
+## Roblox Story System (added 2026-12-17)
+Skill: `skills/roblox-story-system/SKILL.md` — channel brand kit + 4-niche formula library (In This Town / Huss Huss Huss / Stand / Karma), uniqueness engine, idea-prompt and upload-package rules. Pipeline: idea (niche+uniqueness gate) -> script (hook sentence 1, <=4 characters/places, seeable beats) -> packaging (5 counted titles, pinned comment) -> publish checklist. Gate additions never lower existing rules: hook <=3s, rule visible Frame 0, twist/callback ending, no "Roblox" in name/handle/logo.
