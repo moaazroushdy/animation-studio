@@ -34,3 +34,18 @@ description: "بوابة الجودة النهائية قبل النشر: تشي
 
 ## Symptom→Cause→Fix gate (2026-12-16)
 Mandatory skill: `09-build-and-qa/skills/symptom-cause-fix-diagnostics/SKILL.md`. Score Promise/Tension/Know/Teach/Feel Seen/Yourself/Past Results 0/1/2 before release; primary row = 2. Relevance/trust judged by parents/teachers; comment and buyer asks target adults only, never children; safety vetoes outrank the score. Post-release diagnosis uses denominators, comparable median, earliest broken stage, rival causes, one-variable decision.
+
+<!-- bounded-hill-climbing:v1 -->
+## Bounded Hill-Climb Contract
+
+Core mechanics: [skills/bounded-hill-climbing/SKILL.md](../../../skills/bounded-hill-climbing/SKILL.md). Apply them to **qa-gate** — "بوابة الجودة النهائية قبل النشر: تشيك ليست بتفشل الفشلين المرفوضين صور ثابتة، صوت واحد مسطّح، وبقية الفحوص بالملف الناتج نفسه مش بالخطة. حمّلها في G5 وقبل أي نشر."
+- **Candidates:** generate diverse design candidates differing by concept, hierarchy, layout, type/colour, density, component states, and motion; screen cheaply before expensive production/judging.
+- **Objective (frozen before scoring):** task comprehension 25, hierarchy 20, usability 20, trust/action 15, aesthetics/signature 10, RTL/accessibility 10.
+- **Hard gates:** console clean; no overflow; contrast/focus/targets pass; all states designed; Arabic/RTL intact.
+- **Evidence:** same-content mobile/desktop screenshots, task flow, deterministic checks, blind pairwise finalists; proposer and judge stay separate where feasible, with blind randomised pairwise finalists for subjective choices.
+- **Budget:** micro = 3 candidates, beam 2, 1 refinement + 1 final round; standard = 5–8 screened to beam 3, max 2 refinement rounds here + max 3 final-whole rounds; deep only by explicit owner order with a written cap.
+- **Refinement:** keep a diverse beam/Pareto set, change one lever at a time (declare coupled surfaces), accept only improvement above evaluator noise with no hard-gate/guardrail regression, and revert losers.
+- **Stop:** target reached, 2 no-keep rounds, marginal gain inside noise/below threshold, evaluator disagreement dominates, or time/cost/render cap reached; one bounded bold jump only if budget remains.
+- **Final whole:** verify the whole flow in the real browser/device sizes, including empty/error/loading states; then run the repo final-whole climb before ship/publish.
+- **Ledger:** record candidate, lever, evidence, score, gates, cost, keep/revert/beam decision, and next hypothesis in the repo hill-climb ledger.
+- **Viral Front Gate:** before production, this skill inherits Stage 0 seed/persona, demand, one promise, packaging/opening, retention, share/save, emotion, and score/gate; no script/render before pass or logged owner override.
