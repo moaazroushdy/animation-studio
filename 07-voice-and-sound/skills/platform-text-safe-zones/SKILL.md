@@ -34,10 +34,10 @@ Arabic RTL text starts from the right, so the right rail is doubly dangerous.
 
 | Element | Box (x, y) | Size |
 |---|---|---|
-| Hook/headline (frame 0) | x140–760, y300–560 | 84–120px ExtraBold, ≤4 words/line, 2 lines max |
-| Face/eyes | y560–900, x140–760 | never under caption block |
+| Text hook (frame 0, TOP pill/banner) | x140–760, **y300–420** | pill/banner treatment (named option, e.g. yellow pill); 84–120px ExtraBold, ≤4 words/line; 2-line hook may extend to y560 ONLY if pill zone insufficient — declare which; never below eye line |
+| Face/eyes + EYE-LINE LOCK | face y560–900, x140–760; **eyes on eye-line y≈640 (band y600–700)** | eye y within ±20px across cuts AND zoom/punch-in; zoom scales around eye line, never drifts eyes up/down; never under caption block |
 | Disclaimer pill (persistent) | x140–760, y880–970 | 36–44px, white 90% on black 55% pill |
-| Captions (burned) | x140–760, **y990–1240** | 60–80px bold, ≤25 chars/line Arabic, 2 lines |
+| Captions (burned, LOWER-MIDDLE zone) | x140–760, **y990–1240** | word-by-word synced, below eye line, above error zone; 60–80px bold, ≤25 chars/line Arabic, 2 lines |
 | Lower-third name | x140–700, y760–860 | 48–60px |
 | Price/CTA chip | x140–700, y300–420 or above captions | 64–84px, never right rail |
 | Logo/watermark | x140–360, y300–420 | small, quiet; never bottom/right |
@@ -45,6 +45,34 @@ Arabic RTL text starts from the right, so the right rail is doubly dangerous.
 **Correction of earlier guidance:** captions at y1240–1480 sit UNDER platform
 UI (bottom clear starts y1248). Captions must END by y1240. Disclaimer never
 in bottom strip; above captions or top-safe pill.
+
+## Owner order 2026-12-21 — text placement from reel (all video repos EXCEPT explainer)
+Source: Facebook reel by عبدالرحمن خالد, posted 2026-12-14 as shown,
+https://www.facebook.com/reel/1546305397326050/ (~10s loop, talking head).
+Owner: «ظبط من دى اماكن الكتابة فى كل الريبوز الفيديوهات اللى عندى ما عادا
+الاكسبلينر». Honest note: the reel gave positions QUALITATIVELY (eyes here /
+caption here / text hook at top / green safe zone / red error zone / keep
+eyes at same level when zooming) and no numbers; every pixel value below is
+our measured MASTER system above, reconciled with the reel's checklist.
+Explainer repos/skills are EXCLUDED from this order by the owner.
+
+1. **Text hook at TOP:** hook pill/banner zone **x140–760, y300–420** (inside
+   safe top). Longer 2-line hook may extend to y560 only if the pill zone is
+   insufficient — declare which in the plan. Frame-0 text hook never below
+   the eye line.
+2. **Eye-line lock:** eyes fixed at **eye-line y≈640 (band y600–700)**, face
+   y560–900. Across cuts AND zoom/punch-in, eye y stays within **±20px**;
+   zoom scales around the eye line, never drifts eyes up/down. Applies to
+   talking-head/presenter/character close-ups in all formats (Closa, Noura,
+   ads, stickman faces where applicable).
+3. **Captions lower-middle:** **x140–760, y990–1240**, word-by-word synced,
+   below the eye line, above the error zone (already law, now named).
+4. **Green safe zone** = MASTER box **x120–888, y288–1248** (below y840
+   x120–780). All text and critical content lives here.
+5. **Red ERROR ZONE — hard veto, QC hard fail (not a warning):** top
+   **y<288**, bottom strip **y1248–1920**, right rail **x780–1080 below
+   y840**. No text, no eyes/face-critical, no product-critical content there
+   under any circumstances. Caption CTA lives in post text, not burned low.
 
 ## Typography rules (essence: Bringhurst, Lupton, Ruder, Hochuli, Santa Maria)
 - Hierarchy by size/weight/space, one message per zone: hook > caption > disclaimer.
@@ -80,21 +108,6 @@ BBC Subtitle Guidelines (vertical lines/size); Netflix Timed Text Arabic
 *Detail in Typography*; Santa Maria *On Web Typography*. Own words; numbers
 are platform-published or measured from platform files, labelled as such.
 
-<!-- bounded-hill-climbing:v1 -->
-## Bounded Hill-Climb Contract
-
-Core mechanics: [skills/bounded-hill-climbing/SKILL.md](../../../skills/bounded-hill-climbing/SKILL.md). Apply them to **platform-text-safe-zones** — Where on-screen text, captions, hooks, disclaimers, logos and CTAs may sit on 9:16 video per platform TikTok, YouTube Shorts, Facebook/Instagram Reels with pixel safe zones, overlay templates and a QC gate. Mandatory whe
-- **Candidates:** generate diverse voice/audio candidates differing by performer/voice, emotion direction, pace, pause map, music/SFX, and mix; screen cheaply before expensive production/judging.
-- **Objective (frozen before scoring):** intelligibility 30, emotion fit 25, dialect/pronunciation 20, rhythm 15, mix/loudness 10.
-- **Hard gates:** Egyptian dialect where required; no meaning-changing pronunciation error; gender/character match; no music unless ordered/appropriate.
-- **Evidence:** hardest-line audition, transcribe-back, loudness/true-peak, first-3s and closing listen; proposer and judge stay separate where feasible, with blind randomised pairwise finalists for subjective choices.
-- **Budget:** micro = 3 candidates, beam 2, 1 refinement + 1 final round; standard = 5–8 screened to beam 3, max 2 refinement rounds here + max 3 final-whole rounds; deep only by explicit owner order with a written cap.
-- **Refinement:** keep a diverse beam/Pareto set, change one lever at a time (declare coupled surfaces), accept only improvement above evaluator noise with no hard-gate/guardrail regression, and revert losers.
-- **Stop:** target reached, 2 no-keep rounds, marginal gain inside noise/below threshold, evaluator disagreement dominates, or time/cost/render cap reached; one bounded bold jump only if budget remains.
-- **Final whole:** check voice against picture beats, captions, emotion arc, and ending; then run the repo final-whole climb before ship/publish.
-- **Ledger:** record candidate, lever, evidence, score, gates, cost, keep/revert/beam decision, and next hypothesis in the repo hill-climb ledger.
-- **Viral Front Gate:** before production, this skill inherits Stage 0 seed/persona, demand, one promise, packaging/opening, retention, share/save, emotion, and score/gate; no script/render before pass or logged owner override.
-
 <!-- incomplete-list-open-loop:v1 -->
 ## Incomplete-List Open Loop (owner order 2026-12-19)
 Where a list/table/checklist genuinely fits, consider the empty-table
@@ -112,20 +125,17 @@ vs comparable work, one variable per test. Evidence: Logan Forsyth breakdown
 
 <!-- hook-taxonomy-mandatory:v1 -->
 ## Hooks Mandatory (owner order 2026-12-20)
-Every video/output here MUST pass the hook gate
-(`skills/hook-taxonomy-mandatory/SKILL.md`, 36 hook types:
-anticipation, fake-out, danger, curiosity gap, incomplete list,
-process-first, before/after, impossible number, villain, confession,
-wrong-answer, countdown, comparison, shock, question, pattern
-interrupt, audio/text hooks, and more). No script/render without
-declared hook: types, source scene, Frame 0, 0-4 word text, first
-line, first sound, open question, stakes, partial/full payoff times.
-STORY LAW: open at the MOST EXCITING scene (cold open / in medias
-res), withhold its outcome, then rewind/continue and return to that
-scene for payoff; never setup/greeting/logo/title/definition first.
-Muted 2s: topic+stakes+question. Hill-climb 5-8 hook TYPES -> beam 3
--> blind pairwise; partial payoff ~25%, re-hook 40-60%, full payoff +
-callback. Adaptation here: most-exciting-scene cold open for stories; anticipation/fake-out/danger where they fit; wisdom/verdict as payoff. Truth/Arabic veto;
+Every video/output from this skill MUST pass `hook-taxonomy-mandatory`
+(36 hook types: anticipation, fake-out, danger, curiosity gap,
+incomplete list, process-first, before/after, impossible number,
+villain, confession, wrong-answer, countdown, comparison, shock,
+question, pattern interrupt, audio/text hooks, and more). No script/
+render without declared hook: types, source scene, Frame 0, 0-4 word
+text, first line, first sound, open question, stakes, partial/full
+payoff times. STORY LAW: open at the MOST EXCITING scene (cold open /
+in medias res), withhold its outcome, then rewind/continue and return
+to that scene for payoff; never setup/greeting/logo/title/definition
+first. Muted 2s: topic+stakes+question. Hill-climb 5-8 hook TYPES ->
+beam 3 -> blind pairwise; partial payoff ~25%, re-hook 40-60%, full
+payoff + callback. Adaptation here: 0-4 word Frame-0 text hook, muted 168px readable, zero title duplication. Truth/Arabic veto;
 measure VVSA/stayed + APV/completion, predicted vs realised logged.
-Evidence: Sam Foundation reel anticipation/fake-out/danger (creator
-claim, lead-magnet engagement, not proof); no hook guarantees virality.
